@@ -10,6 +10,8 @@ Artsen is a framework-independent design system for websites, research tools, an
 
 *The research workbench is a working reference with illustrative records. The capture uses available fonts; the full production font proof is still open.*
 
+**[Browse the living documentation](https://brand.artsendesign.com/)** — foundations, component examples, token explorer and downloadable agent skills. See the [site build and deployment guide](site/README.md).
+
 ## Contents
 
 - [Status and scope](#status-and-scope)
@@ -33,7 +35,8 @@ The public source preview contains the v0.5.3 design contract and the v0.5.5 dis
 | Studio, publication, research workbench and embedded examples | Available |
 | Implementation and review skills | Buildable from source; provider installation and activation not independently verified |
 | Font loaders and Material Symbols Sharp SVG subset | Available; full real-font proof pending |
-| Advanced interactive components, framework adapters and living gallery | Planned |
+| Living documentation and starter component gallery | Public preview |
+| Advanced interactive components and framework adapters | Planned |
 | Accessibility | WCAG 2.2 AA target; bounded tests, not a compliance claim |
 
 ## Design foundations
@@ -134,6 +137,7 @@ The theme and density selectors in the reference pages are demonstration control
 brand/                 Canonical tokens, starter CSS, assets, examples and tests
 agents/                Skill source, reference index and provider manifests
 docs/                  Documentation guidance and visual assets
+site/                  Living documentation build and deployment guide
 tests/                 Distribution checks
 build_agent_packages.py  Generate skills, ZIPs and portable Markdown
 ```
