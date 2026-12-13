@@ -1,0 +1,110 @@
+# Token lifecycle — v0.5.3
+
+Keep same-valued tokens when their roles may diverge. Obtain cross-project usage evidence and owner approval before deprecating aliases. v0.5.0 added two shared selection aliases and raised compact label sizing to 14px; v0.5.2 retained all 488 names and values. v0.5.3 keeps every existing name, changes the UI family and five heading/display aliases, and adds seven primitives for display typography and Material Symbols. The palette and all theme mappings are unchanged.
+
+The inventory below is a static reference scan of the released starter, examples, specimen and manifest aliases, supplemented by the known geometry input in the example generator. A name that is not referenced here may still be used in adopting projects; it is not automatically a deletion candidate or a demonstrated component. A token count is inventory metadata, not a quality measure.
+
+488 previous names retained; seven added; six existing literal values changed by the approved typography migration. The former decorative image-opacity usage was removed from the reference figure.
+
+## Reserved / not yet demonstrated by references
+
+- `--ad-alert-radius`
+- `--ad-aspect-banner`
+- `--ad-aspect-classic`
+- `--ad-aspect-landscape`
+- `--ad-aspect-portrait`
+- `--ad-aspect-square`
+- `--ad-aspect-video`
+- `--ad-avatar-radius`
+- `--ad-avatar-size`
+- `--ad-breakpoint-lg`
+- `--ad-breakpoint-md`
+- `--ad-breakpoint-sm`
+- `--ad-breakpoint-xl`
+- `--ad-breakpoint-xxl`
+- `--ad-check-line`
+- `--ad-check-radius`
+- `--ad-check-selected-ink`
+- `--ad-color-alloy`
+- `--ad-color-black`
+- `--ad-color-carbon`
+- `--ad-color-ether`
+- `--ad-color-matter`
+- `--ad-color-on-signal`
+- `--ad-color-paper`
+- `--ad-color-signal`
+- `--ad-color-signal-dark-ink`
+- `--ad-color-signal-light-ink`
+- `--ad-color-void`
+- `--ad-color-white`
+- `--ad-control-min-target`
+- `--ad-control-small`
+- `--ad-ease-enter`
+- `--ad-ease-exit`
+- `--ad-ease-linear`
+- `--ad-geometry-angle-obtuse`
+- `--ad-geometry-angle-third`
+- `--ad-geometry-register-dot`
+- `--ad-geometry-register-gap`
+- `--ad-geometry-register-unit`
+- `--ad-geometry-symbol-opacity`
+- `--ad-graph-edge-muted`
+- `--ad-graph-edge-selected-width`
+- `--ad-graph-edge-solid`
+- `--ad-graph-node-size`
+- `--ad-graph-node-size-selected`
+- `--ad-icon-color`
+- `--ad-icon-sm`
+- `--ad-icon-stroke-strong`
+- `--ad-icon-xl`
+- `--ad-icon-xs`
+- `--ad-layout-sidebar`
+- `--ad-nav-active-ink`
+- `--ad-nav-active-line`
+- `--ad-nav-gap`
+- `--ad-nav-height`
+- `--ad-nav-ink`
+- `--ad-opacity-muted-image`
+- `--ad-opacity-opaque`
+- `--ad-opacity-overlay`
+- `--ad-opacity-subtle`
+- `--ad-popover-bg`
+- `--ad-popover-line`
+- `--ad-popover-pad`
+- `--ad-popover-radius`
+- `--ad-popover-shadow`
+- `--ad-role-accent-subtle`
+- `--ad-role-chart-5`
+- `--ad-role-chart-6`
+- `--ad-role-chart-axis`
+- `--ad-role-chart-grid`
+- `--ad-role-ether`
+- `--ad-role-ether-ink`
+- `--ad-role-ether-subtle`
+- `--ad-role-ink-disabled`
+- `--ad-role-nav-active-marker`
+- `--ad-role-success-line`
+- `--ad-role-warning-line`
+- `--ad-semantic-columns`
+- `--ad-semantic-grid-gap`
+- `--ad-semantic-motif-stroke`
+- `--ad-size-11`
+- `--ad-size-28`
+- `--ad-size-80`
+- `--ad-size-96`
+- `--ad-table-selected`
+- `--ad-time-enter`
+- `--ad-time-fast`
+- `--ad-time-slow`
+- `--ad-tooltip-bg`
+- `--ad-tooltip-ink`
+- `--ad-tooltip-pad`
+- `--ad-tooltip-radius`
+- `--ad-tooltip-size`
+- `--ad-z-base`
+- `--ad-z-dialog`
+- `--ad-z-dropdown`
+- `--ad-z-overlay`
+- `--ad-z-raised`
+- `--ad-z-sticky`
+- `--ad-z-toast`

@@ -1,0 +1,7 @@
+{
+  "name": "artsen-design-system",
+  "version": "0.5.5",
+  "description": "Implement and review authorized Artsen interfaces using the v0.5.3 design contract.",
+  "author": {"name": "Artsen Design"},
+  "keywords": ["design-system", "frontend", "accessibility", "design-review"]
+}

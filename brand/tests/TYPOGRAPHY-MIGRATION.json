@@ -1,0 +1,42 @@
+{
+  "baseline": "0.5.2",
+  "release": "0.5.3",
+  "retained_names": 488,
+  "unchanged_existing_literals": 482,
+  "changed": {
+    "font-sans": {
+      "old": "\"Archivo\", \"Helvetica Neue\", Arial, sans-serif",
+      "new": "\"Open Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+    },
+    "type-display-family": {
+      "old": "var(--ad-font-sans)",
+      "new": "var(--ad-font-display)"
+    },
+    "type-h1-family": {
+      "old": "var(--ad-font-sans)",
+      "new": "var(--ad-font-display)"
+    },
+    "type-h2-family": {
+      "old": "var(--ad-font-sans)",
+      "new": "var(--ad-font-display)"
+    },
+    "type-h3-family": {
+      "old": "var(--ad-font-sans)",
+      "new": "var(--ad-font-display)"
+    },
+    "type-h4-family": {
+      "old": "var(--ad-font-sans)",
+      "new": "var(--ad-font-display)"
+    }
+  },
+  "added": {
+    "font-display": "\"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+    "font-icon": "\"Material Symbols Sharp\"",
+    "icon-fill-default": "0",
+    "icon-fill-selected": "1",
+    "icon-grade": "0",
+    "icon-optical-size": "24",
+    "icon-weight": "400"
+  },
+  "theme_density_media_unchanged": true
+}

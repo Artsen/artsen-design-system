@@ -1,0 +1,67 @@
+ARTSEN v0.5.3 RELEASE VALIDATION — Chromium 144.0.7559.96
+
+The owner approved Montserrat + Open Sans, optional Source Serif 4 / IBM Plex Mono, and Material Symbols Sharp. All 488 prior names retained; seven added; exactly six prior literal values changed (font-sans plus display and heading aliases). The other 482 existing literal values, theme/density/responsive/media mappings, color and geometry values are unchanged. See tests/TYPOGRAPHY-MIGRATION.json. No prior project or repository was modified.
+
+Current runs:
+- build_tokens.py and tests/check_tokens.py PASS: 495 names, 249/249 defined contrast pairs, 72 combined alias-resolution configurations; CSS/JSON and color subset references.
+- tests/test_examples.py: 135/135 reference layouts and selected interactions PASS.
+- test_specimen.py: 45/45 specimen layouts and selected interactions PASS.
+- tests/test_embed_demo.py: 45/45 embedding layouts and independent child modes PASS.
+- tests/test_typography.py: 45/45 typography preview layouts PASS; seven upstream SVG Git blob hashes match, SVG fills inherit color, unverified ligatures hidden and labels remain, blocked network reports missing hosted faces. Total responsive combinations: 270/270.
+- tests/test_integration.py: 324 nested mode comparisons, 96 button/link states, 2 host isolation, 27 keyboard, 10 media scope, 3 forced-colors and 4 default scope checks PASS.
+- tests/prove_fonts.py (installed-only diagnostic): 5/20 rendered-family probes matched (four Open Sans family weights and one studio body probe), 30/30 text scaling layout checks PASS. Exit 2, BLOCKED: no official supplied font metadata; Montserrat, Source Serif 4 and IBM Plex Mono unavailable. See tests/font-diagnostic.json. The Open Sans matches are not official font/version proof. No hosted face success was exercised.
+
+Limits: Google Fonts CDN DNS resolution unavailable; the optional loading preview is not a production typeface proof. Screenshots use available Open Sans and fallbacks for other fonts. Actual-font/weight/style and tracking approval, broader browser and assistive technology testing, public motif/identity review and adopting-project verification remain open. No font binaries are bundled. The seven authentic upstream Material Symbols Sharp SVGs are included with Apache-2.0 license; full icon library and framework components are not bundled.
+
+--- Current specimen run ---
+Chromium browser smoke checks, v0.5.3 typography release, December 2026
+45 theme × density × viewport checks; zero page-level horizontal overflow; verified computed background, body size, and control token.
+Interactive action, form submit/reset, filter (match/empty), CSS export byte equality, reduced motion and coarse pointer verified. No page errors.
+Not a comprehensive accessibility audit. Screen reader, forced colors, visual typeface proof, native platforms and full component state matrix remain untested.
+
+light/standard/320: PASS, {'width': 320, 'scroll': 320, 'bg': 'rgb(243, 240, 232)', 'body': '16px', 'button': '44px', 'root': '2.75rem'}
+light/standard/390: PASS, {'width': 390, 'scroll': 390, 'bg': 'rgb(243, 240, 232)', 'body': '16px', 'button': '44px', 'root': '2.75rem'}
+light/standard/768: PASS, {'width': 768, 'scroll': 768, 'bg': 'rgb(243, 240, 232)', 'body': '16px', 'button': '44px', 'root': '2.75rem'}
+light/standard/1024: PASS, {'width': 1024, 'scroll': 1024, 'bg': 'rgb(243, 240, 232)', 'body': '16px', 'button': '44px', 'root': '2.75rem'}
+light/standard/1440: PASS, {'width': 1440, 'scroll': 1440, 'bg': 'rgb(243, 240, 232)', 'body': '16px', 'button': '44px', 'root': '2.75rem'}
+light/compact/320: PASS, {'width': 320, 'scroll': 320, 'bg': 'rgb(243, 240, 232)', 'body': '14px', 'button': '32px', 'root': '2rem'}
+light/compact/390: PASS, {'width': 390, 'scroll': 390, 'bg': 'rgb(243, 240, 232)', 'body': '14px', 'button': '32px', 'root': '2rem'}
+light/compact/768: PASS, {'width': 768, 'scroll': 768, 'bg': 'rgb(243, 240, 232)', 'body': '14px', 'button': '32px', 'root': '2rem'}
+light/compact/1024: PASS, {'width': 1024, 'scroll': 1024, 'bg': 'rgb(243, 240, 232)', 'body': '14px', 'button': '32px', 'root': '2rem'}
+light/compact/1440: PASS, {'width': 1440, 'scroll': 1440, 'bg': 'rgb(243, 240, 232)', 'body': '14px', 'button': '32px', 'root': '2rem'}
+light/expressive/320: PASS, {'width': 320, 'scroll': 320, 'bg': 'rgb(243, 240, 232)', 'body': '18px', 'button': '52px', 'root': '3.25rem'}
+light/expressive/390: PASS, {'width': 390, 'scroll': 390, 'bg': 'rgb(243, 240, 232)', 'body': '18px', 'button': '52px', 'root': '3.25rem'}
+light/expressive/768: PASS, {'width': 768, 'scroll': 768, 'bg': 'rgb(243, 240, 232)', 'body': '18px', 'button': '52px', 'root': '3.25rem'}
+light/expressive/1024: PASS, {'width': 1024, 'scroll': 1024, 'bg': 'rgb(243, 240, 232)', 'body': '18px', 'button': '52px', 'root': '3.25rem'}
+light/expressive/1440: PASS, {'width': 1440, 'scroll': 1440, 'bg': 'rgb(243, 240, 232)', 'body': '18px', 'button': '52px', 'root': '3.25rem'}
+dark/standard/320: PASS, {'width': 320, 'scroll': 320, 'bg': 'rgb(24, 25, 22)', 'body': '16px', 'button': '44px', 'root': '2.75rem'}
+dark/standard/390: PASS, {'width': 390, 'scroll': 390, 'bg': 'rgb(24, 25, 22)', 'body': '16px', 'button': '44px', 'root': '2.75rem'}
+dark/standard/768: PASS, {'width': 768, 'scroll': 768, 'bg': 'rgb(24, 25, 22)', 'body': '16px', 'button': '44px', 'root': '2.75rem'}
+dark/standard/1024: PASS, {'width': 1024, 'scroll': 1024, 'bg': 'rgb(24, 25, 22)', 'body': '16px', 'button': '44px', 'root': '2.75rem'}
+dark/standard/1440: PASS, {'width': 1440, 'scroll': 1440, 'bg': 'rgb(24, 25, 22)', 'body': '16px', 'button': '44px', 'root': '2.75rem'}
+dark/compact/320: PASS, {'width': 320, 'scroll': 320, 'bg': 'rgb(24, 25, 22)', 'body': '14px', 'button': '32px', 'root': '2rem'}
+dark/compact/390: PASS, {'width': 390, 'scroll': 390, 'bg': 'rgb(24, 25, 22)', 'body': '14px', 'button': '32px', 'root': '2rem'}
+dark/compact/768: PASS, {'width': 768, 'scroll': 768, 'bg': 'rgb(24, 25, 22)', 'body': '14px', 'button': '32px', 'root': '2rem'}
+dark/compact/1024: PASS, {'width': 1024, 'scroll': 1024, 'bg': 'rgb(24, 25, 22)', 'body': '14px', 'button': '32px', 'root': '2rem'}
+dark/compact/1440: PASS, {'width': 1440, 'scroll': 1440, 'bg': 'rgb(24, 25, 22)', 'body': '14px', 'button': '32px', 'root': '2rem'}
+dark/expressive/320: PASS, {'width': 320, 'scroll': 320, 'bg': 'rgb(24, 25, 22)', 'body': '18px', 'button': '52px', 'root': '3.25rem'}
+dark/expressive/390: PASS, {'width': 390, 'scroll': 390, 'bg': 'rgb(24, 25, 22)', 'body': '18px', 'button': '52px', 'root': '3.25rem'}
+dark/expressive/768: PASS, {'width': 768, 'scroll': 768, 'bg': 'rgb(24, 25, 22)', 'body': '18px', 'button': '52px', 'root': '3.25rem'}
+dark/expressive/1024: PASS, {'width': 1024, 'scroll': 1024, 'bg': 'rgb(24, 25, 22)', 'body': '18px', 'button': '52px', 'root': '3.25rem'}
+dark/expressive/1440: PASS, {'width': 1440, 'scroll': 1440, 'bg': 'rgb(24, 25, 22)', 'body': '18px', 'button': '52px', 'root': '3.25rem'}
+slate/standard/320: PASS, {'width': 320, 'scroll': 320, 'bg': 'rgb(8, 10, 18)', 'body': '16px', 'button': '44px', 'root': '2.75rem'}
+slate/standard/390: PASS, {'width': 390, 'scroll': 390, 'bg': 'rgb(8, 10, 18)', 'body': '16px', 'button': '44px', 'root': '2.75rem'}
+slate/standard/768: PASS, {'width': 768, 'scroll': 768, 'bg': 'rgb(8, 10, 18)', 'body': '16px', 'button': '44px', 'root': '2.75rem'}
+slate/standard/1024: PASS, {'width': 1024, 'scroll': 1024, 'bg': 'rgb(8, 10, 18)', 'body': '16px', 'button': '44px', 'root': '2.75rem'}
+slate/standard/1440: PASS, {'width': 1440, 'scroll': 1440, 'bg': 'rgb(8, 10, 18)', 'body': '16px', 'button': '44px', 'root': '2.75rem'}
+slate/compact/320: PASS, {'width': 320, 'scroll': 320, 'bg': 'rgb(8, 10, 18)', 'body': '14px', 'button': '32px', 'root': '2rem'}
+slate/compact/390: PASS, {'width': 390, 'scroll': 390, 'bg': 'rgb(8, 10, 18)', 'body': '14px', 'button': '32px', 'root': '2rem'}
+slate/compact/768: PASS, {'width': 768, 'scroll': 768, 'bg': 'rgb(8, 10, 18)', 'body': '14px', 'button': '32px', 'root': '2rem'}
+slate/compact/1024: PASS, {'width': 1024, 'scroll': 1024, 'bg': 'rgb(8, 10, 18)', 'body': '14px', 'button': '32px', 'root': '2rem'}
+slate/compact/1440: PASS, {'width': 1440, 'scroll': 1440, 'bg': 'rgb(8, 10, 18)', 'body': '14px', 'button': '32px', 'root': '2rem'}
+slate/expressive/320: PASS, {'width': 320, 'scroll': 320, 'bg': 'rgb(8, 10, 18)', 'body': '18px', 'button': '52px', 'root': '3.25rem'}
+slate/expressive/390: PASS, {'width': 390, 'scroll': 390, 'bg': 'rgb(8, 10, 18)', 'body': '18px', 'button': '52px', 'root': '3.25rem'}
+slate/expressive/768: PASS, {'width': 768, 'scroll': 768, 'bg': 'rgb(8, 10, 18)', 'body': '18px', 'button': '52px', 'root': '3.25rem'}
+slate/expressive/1024: PASS, {'width': 1024, 'scroll': 1024, 'bg': 'rgb(8, 10, 18)', 'body': '18px', 'button': '52px', 'root': '3.25rem'}
+slate/expressive/1440: PASS, {'width': 1440, 'scroll': 1440, 'bg': 'rgb(8, 10, 18)', 'body': '18px', 'button': '52px', 'root': '3.25rem'}
+Rail view switching, filter, desktop collapse and mobile disclosure: PASS

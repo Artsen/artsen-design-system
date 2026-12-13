@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "artsen-design-system",
+  "version": "0.5.5",
+  "description": "Implement and review authorized Artsen interfaces with the pinned v0.5.3 design contract, exact tokens, typography, iconography and evidence-based validation.",
+  "author": {"name": "Artsen Design"},
+  "keywords": ["design-system", "design-tokens", "frontend", "accessibility", "design-review"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Artsen Design System",
+        "shortDescription": "Implement and review Artsen interfaces.",
+        "longDescription": "Two portable skills for authorized Artsen design implementation and read-only review, with the complete pinned brand reference and test guidance. No MCP service required.",
+        "developerName": "Artsen Design",
+        "defaultPrompt": ["Apply the Artsen design system to this interface while preserving existing behavior.", "Review this Artsen implementation against the brand standards without changing files."],
+        "brandColor": "#FF7096",
+        "composerIcon": "./assets/plugin-icon.svg",
+        "logo": "./assets/plugin-icon.svg"
+      }
+    }
+  }
+}

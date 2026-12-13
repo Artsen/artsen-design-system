@@ -1,0 +1,496 @@
+token,layer,paper_declaration,carbon_declaration,slate_declaration,paper_resolved,carbon_resolved,slate_resolved,compact_override,expressive_override,reference_status
+--ad-alert-line-width,shared / component,var(--ad-stroke-medium),var(--ad-stroke-medium),var(--ad-stroke-medium),2px,2px,2px,,,direct reference
+--ad-alert-pad,shared / component,var(--ad-space-16),var(--ad-space-16),var(--ad-space-16),1rem,1rem,1rem,,,direct reference
+--ad-alert-radius,shared / component,var(--ad-radius-none),var(--ad-radius-none),var(--ad-radius-none),0,0,0,,,reserved / not demonstrated
+--ad-aspect-banner,primitive,21 / 9,21 / 9,21 / 9,21 / 9,21 / 9,21 / 9,,,reserved / not demonstrated
+--ad-aspect-classic,primitive,4 / 3,4 / 3,4 / 3,4 / 3,4 / 3,4 / 3,,,reserved / not demonstrated
+--ad-aspect-landscape,primitive,3 / 2,3 / 2,3 / 2,3 / 2,3 / 2,3 / 2,,,reserved / not demonstrated
+--ad-aspect-portrait,primitive,3 / 4,3 / 4,3 / 4,3 / 4,3 / 4,3 / 4,,,reserved / not demonstrated
+--ad-aspect-square,primitive,1 / 1,1 / 1,1 / 1,1 / 1,1 / 1,1 / 1,,,reserved / not demonstrated
+--ad-aspect-video,primitive,16 / 9,16 / 9,16 / 9,16 / 9,16 / 9,16 / 9,,,reserved / not demonstrated
+--ad-avatar-radius,shared / component,var(--ad-radius-full),var(--ad-radius-full),var(--ad-radius-full),9999px,9999px,9999px,,,reserved / not demonstrated
+--ad-avatar-size,shared / component,var(--ad-space-40),var(--ad-space-40),var(--ad-space-40),2.5rem,2.5rem,2.5rem,,,reserved / not demonstrated
+--ad-badge-bg,shared / component,var(--ad-role-surface-subtle),var(--ad-role-surface-subtle),var(--ad-role-surface-subtle),#E8E5DB,#10110F,#0F1115,,,direct reference
+--ad-badge-ink,shared / component,var(--ad-role-ink-secondary),var(--ad-role-ink-secondary),var(--ad-role-ink-secondary),#585B53,#B6B7AE,#B7BECA,,,direct reference
+--ad-badge-pad-x,shared / component,var(--ad-space-8),var(--ad-space-8),var(--ad-space-8),0.5rem,0.5rem,0.5rem,,,direct reference
+--ad-badge-pad-y,shared / component,var(--ad-space-4),var(--ad-space-4),var(--ad-space-4),0.25rem,0.25rem,0.25rem,,,direct reference
+--ad-badge-radius,shared / component,var(--ad-radius-xs),var(--ad-radius-xs),var(--ad-radius-xs),2px,2px,2px,,,direct reference
+--ad-badge-size,shared / component,var(--ad-size-12),var(--ad-size-12),var(--ad-size-12),0.75rem,0.75rem,0.75rem,,,direct reference
+--ad-breakpoint-lg,primitive,64rem,64rem,64rem,64rem,64rem,64rem,,,reserved / not demonstrated
+--ad-breakpoint-md,primitive,48rem,48rem,48rem,48rem,48rem,48rem,,,reserved / not demonstrated
+--ad-breakpoint-sm,primitive,30rem,30rem,30rem,30rem,30rem,30rem,,,reserved / not demonstrated
+--ad-breakpoint-xl,primitive,80rem,80rem,80rem,80rem,80rem,80rem,,,reserved / not demonstrated
+--ad-breakpoint-xxl,primitive,96rem,96rem,96rem,96rem,96rem,96rem,,,reserved / not demonstrated
+--ad-button-danger-bg,shared / component,var(--ad-role-danger-surface),var(--ad-role-danger-surface),var(--ad-role-danger-surface),#F8E0E3,#42222A,#42222A,,,direct reference
+--ad-button-danger-ink,shared / component,var(--ad-role-danger-text),var(--ad-role-danger-text),var(--ad-role-danger-text),#A02740,#F5A0A9,#F5A0A9,,,direct reference
+--ad-button-danger-line,shared / component,var(--ad-role-danger-line),var(--ad-role-danger-line),var(--ad-role-danger-line),#A02740,#F5A0A9,#F5A0A9,,,direct reference
+--ad-button-gap,shared / component,var(--ad-space-8),var(--ad-space-8),var(--ad-space-8),0.5rem,0.5rem,0.5rem,,,direct reference
+--ad-button-height,shared / component,var(--ad-semantic-control-height),var(--ad-semantic-control-height),var(--ad-semantic-control-height),2.75rem,2.75rem,2.75rem,,,direct reference
+--ad-button-pad-x,shared / component,var(--ad-space-16),var(--ad-space-16),var(--ad-space-16),1rem,1rem,1rem,,,direct reference
+--ad-button-primary-bg,shared / component,var(--ad-role-action),var(--ad-role-action),var(--ad-role-action),#181916,#F3F0E8,#E6E8EC,,,direct reference
+--ad-button-primary-hover,shared / component,var(--ad-role-action-hover),var(--ad-role-action-hover),var(--ad-role-action-hover),#363833,#E8E5DB,#B7BECA,,,direct reference
+--ad-button-primary-ink,shared / component,var(--ad-role-action-ink),var(--ad-role-action-ink),var(--ad-role-action-ink),#FFFFFF,#181916,#080A12,,,direct reference
+--ad-button-primary-pressed,shared / component,var(--ad-role-action-pressed),var(--ad-role-action-pressed),var(--ad-role-action-pressed),#585B53,#D8D5CA,#9AA3B2,,,direct reference
+--ad-button-radius,shared / component,var(--ad-semantic-control-radius),var(--ad-semantic-control-radius),var(--ad-semantic-control-radius),2px,2px,2px,,,direct reference
+--ad-button-secondary-bg,shared / component,transparent,transparent,transparent,transparent,transparent,transparent,,,direct reference
+--ad-button-secondary-hover,shared / component,var(--ad-role-surface-hover),var(--ad-role-surface-hover),var(--ad-role-surface-hover),#E8E5DB,#363833,#151923,,,direct reference
+--ad-button-secondary-ink,shared / component,var(--ad-role-ink),var(--ad-role-ink),var(--ad-role-ink),#181916,#F3F0E8,#E6E8EC,,,direct reference
+--ad-button-secondary-line,shared / component,var(--ad-role-line-strong),var(--ad-role-line-strong),var(--ad-role-line-strong),#77796F,#77796F,#778394,,,direct reference
+--ad-button-signal-bg,shared / component,var(--ad-role-signal-action),var(--ad-role-signal-action),var(--ad-role-signal-action),#FF7096,#FF7096,#FF7096,,,direct reference
+--ad-button-signal-hover,shared / component,var(--ad-role-signal-hover),var(--ad-role-signal-hover),var(--ad-role-signal-hover),#FFABC1,#FFABC1,#FFABC1,,,direct reference
+--ad-button-signal-ink,shared / component,var(--ad-role-signal-ink),var(--ad-role-signal-ink),var(--ad-role-signal-ink),#181916,#181916,#181916,,,direct reference
+--ad-button-signal-line,shared / component,var(--ad-role-accent-boundary),var(--ad-role-accent-boundary),var(--ad-role-accent-boundary),#A12E58,#FF7096,#FF7096,,,direct reference
+--ad-button-signal-pressed,shared / component,var(--ad-role-signal-pressed),var(--ad-role-signal-pressed),var(--ad-role-signal-pressed),#F25A84,#F25A84,#F25A84,,,direct reference
+--ad-button-text-size,shared / component,var(--ad-type-label-size),var(--ad-type-label-size),var(--ad-type-label-size),0.875rem,0.875rem,0.875rem,,,direct reference
+--ad-button-weight,shared / component,var(--ad-type-label-weight),var(--ad-type-label-weight),var(--ad-type-label-weight),600,600,600,,,direct reference
+--ad-check-line,shared / component,var(--ad-role-line-strong),var(--ad-role-line-strong),var(--ad-role-line-strong),#77796F,#77796F,#778394,,,reserved / not demonstrated
+--ad-check-radius,shared / component,var(--ad-radius-xs),var(--ad-radius-xs),var(--ad-radius-xs),2px,2px,2px,,,reserved / not demonstrated
+--ad-check-selected-bg,shared / component,var(--ad-role-action),var(--ad-role-action),var(--ad-role-action),#181916,#F3F0E8,#E6E8EC,,,direct reference
+--ad-check-selected-ink,shared / component,var(--ad-role-action-ink),var(--ad-role-action-ink),var(--ad-role-action-ink),#FFFFFF,#181916,#080A12,,,reserved / not demonstrated
+--ad-check-size,shared / component,var(--ad-icon-md),var(--ad-icon-md),var(--ad-icon-md),20px,20px,20px,,,direct reference
+--ad-code-bg,shared / component,var(--ad-role-surface-subtle),var(--ad-role-surface-subtle),var(--ad-role-surface-subtle),#E8E5DB,#10110F,#0F1115,,,direct reference
+--ad-code-ink,shared / component,var(--ad-role-ink),var(--ad-role-ink),var(--ad-role-ink),#181916,#F3F0E8,#E6E8EC,,,direct reference
+--ad-code-line,shared / component,var(--ad-role-line),var(--ad-role-line),var(--ad-role-line),#D8D5CA,#363833,#343B47,,,direct reference
+--ad-code-pad,shared / component,var(--ad-space-16),var(--ad-space-16),var(--ad-space-16),1rem,1rem,1rem,,,direct reference
+--ad-color-alloy,shared / component,var(--ad-color-alloy-400),var(--ad-color-alloy-400),var(--ad-color-alloy-400),#A5A59A,#A5A59A,#A5A59A,,,reserved / not demonstrated
+--ad-color-alloy-300,primitive,#B6B7AE,#B6B7AE,#B6B7AE,#B6B7AE,#B6B7AE,#B6B7AE,,,direct reference
+--ad-color-alloy-400,primitive,#A5A59A,#A5A59A,#A5A59A,#A5A59A,#A5A59A,#A5A59A,,,direct reference
+--ad-color-alloy-500,primitive,#77796F,#77796F,#77796F,#77796F,#77796F,#77796F,,,direct reference
+--ad-color-amber-100,primitive,#F7EACB,#F7EACB,#F7EACB,#F7EACB,#F7EACB,#F7EACB,,,alias dependency
+--ad-color-amber-400,primitive,#E9BF6D,#E9BF6D,#E9BF6D,#E9BF6D,#E9BF6D,#E9BF6D,,,alias dependency
+--ad-color-amber-700,primitive,#79520D,#79520D,#79520D,#79520D,#79520D,#79520D,,,alias dependency
+--ad-color-amber-950,primitive,#3D3019,#3D3019,#3D3019,#3D3019,#3D3019,#3D3019,,,alias dependency
+--ad-color-black,primitive,#000000,#000000,#000000,#000000,#000000,#000000,,,reserved / not demonstrated
+--ad-color-blue-100,primitive,#DFEAF3,#DFEAF3,#DFEAF3,#DFEAF3,#DFEAF3,#DFEAF3,,,alias dependency
+--ad-color-blue-400,primitive,#A7C8E7,#A7C8E7,#A7C8E7,#A7C8E7,#A7C8E7,#A7C8E7,,,alias dependency
+--ad-color-blue-700,primitive,#315F87,#315F87,#315F87,#315F87,#315F87,#315F87,,,alias dependency
+--ad-color-blue-950,primitive,#203445,#203445,#203445,#203445,#203445,#203445,,,alias dependency
+--ad-color-carbon,shared / component,var(--ad-color-carbon-900),var(--ad-color-carbon-900),var(--ad-color-carbon-900),#181916,#181916,#181916,,,reserved / not demonstrated
+--ad-color-carbon-900,primitive,#181916,#181916,#181916,#181916,#181916,#181916,,,direct reference
+--ad-color-carbon-950,primitive,#10110F,#10110F,#10110F,#10110F,#10110F,#10110F,,,direct reference
+--ad-color-ether,shared / component,var(--ad-color-ether-400),var(--ad-color-ether-400),var(--ad-color-ether-400),#B895F4,#B895F4,#B895F4,,,reserved / not demonstrated
+--ad-color-ether-100,primitive,#E6D9FC,#E6D9FC,#E6D9FC,#E6D9FC,#E6D9FC,#E6D9FC,,,direct reference
+--ad-color-ether-400,primitive,#B895F4,#B895F4,#B895F4,#B895F4,#B895F4,#B895F4,,,direct reference
+--ad-color-ether-700,primitive,#6B479E,#6B479E,#6B479E,#6B479E,#6B479E,#6B479E,,,direct reference
+--ad-color-ether-950,primitive,#302341,#302341,#302341,#302341,#302341,#302341,,,direct reference
+--ad-color-graphite-600,primitive,#585B53,#585B53,#585B53,#585B53,#585B53,#585B53,,,direct reference
+--ad-color-graphite-700,primitive,#363833,#363833,#363833,#363833,#363833,#363833,,,direct reference
+--ad-color-graphite-800,primitive,#262824,#262824,#262824,#262824,#262824,#262824,,,direct reference
+--ad-color-green-100,primitive,#E1EFE3,#E1EFE3,#E1EFE3,#E1EFE3,#E1EFE3,#E1EFE3,,,alias dependency
+--ad-color-green-400,primitive,#9AC9A2,#9AC9A2,#9AC9A2,#9AC9A2,#9AC9A2,#9AC9A2,,,alias dependency
+--ad-color-green-700,primitive,#31633C,#31633C,#31633C,#31633C,#31633C,#31633C,,,alias dependency
+--ad-color-green-950,primitive,#1D3323,#1D3323,#1D3323,#1D3323,#1D3323,#1D3323,,,alias dependency
+--ad-color-matter,shared / component,var(--ad-color-graphite-700),var(--ad-color-graphite-700),var(--ad-color-graphite-700),#363833,#363833,#363833,,,reserved / not demonstrated
+--ad-color-on-signal,shared / component,var(--ad-color-carbon-900),var(--ad-color-carbon-900),var(--ad-color-carbon-900),#181916,#181916,#181916,,,reserved / not demonstrated
+--ad-color-paper,shared / component,var(--ad-color-paper-1),var(--ad-color-paper-1),var(--ad-color-paper-1),#F3F0E8,#F3F0E8,#F3F0E8,,,reserved / not demonstrated
+--ad-color-paper-0,primitive,#FFFFFF,#FFFFFF,#FFFFFF,#FFFFFF,#FFFFFF,#FFFFFF,,,direct reference
+--ad-color-paper-1,primitive,#F3F0E8,#F3F0E8,#F3F0E8,#F3F0E8,#F3F0E8,#F3F0E8,,,direct reference
+--ad-color-paper-2,primitive,#E8E5DB,#E8E5DB,#E8E5DB,#E8E5DB,#E8E5DB,#E8E5DB,,,direct reference
+--ad-color-paper-3,primitive,#D8D5CA,#D8D5CA,#D8D5CA,#D8D5CA,#D8D5CA,#D8D5CA,,,direct reference
+--ad-color-red-100,primitive,#F8E0E3,#F8E0E3,#F8E0E3,#F8E0E3,#F8E0E3,#F8E0E3,,,alias dependency
+--ad-color-red-400,primitive,#F5A0A9,#F5A0A9,#F5A0A9,#F5A0A9,#F5A0A9,#F5A0A9,,,alias dependency
+--ad-color-red-700,primitive,#A02740,#A02740,#A02740,#A02740,#A02740,#A02740,,,alias dependency
+--ad-color-red-950,primitive,#42222A,#42222A,#42222A,#42222A,#42222A,#42222A,,,alias dependency
+--ad-color-signal,shared / component,var(--ad-color-signal-400),var(--ad-color-signal-400),var(--ad-color-signal-400),#FF7096,#FF7096,#FF7096,,,reserved / not demonstrated
+--ad-color-signal-100,primitive,#FFE3EB,#FFE3EB,#FFE3EB,#FFE3EB,#FFE3EB,#FFE3EB,,,direct reference
+--ad-color-signal-300,primitive,#FFABC1,#FFABC1,#FFABC1,#FFABC1,#FFABC1,#FFABC1,,,direct reference
+--ad-color-signal-400,primitive,#FF7096,#FF7096,#FF7096,#FF7096,#FF7096,#FF7096,,,direct reference
+--ad-color-signal-500,primitive,#F25A84,#F25A84,#F25A84,#F25A84,#F25A84,#F25A84,,,direct reference
+--ad-color-signal-600,primitive,#B83B66,#B83B66,#B83B66,#B83B66,#B83B66,#B83B66,,,direct reference
+--ad-color-signal-700,primitive,#A12E58,#A12E58,#A12E58,#A12E58,#A12E58,#A12E58,,,direct reference
+--ad-color-signal-800,primitive,#792443,#792443,#792443,#792443,#792443,#792443,,,direct reference
+--ad-color-signal-950,primitive,#421F30,#421F30,#421F30,#421F30,#421F30,#421F30,,,direct reference
+--ad-color-signal-dark-ink,shared / component,var(--ad-color-signal-400),var(--ad-color-signal-400),var(--ad-color-signal-400),#FF7096,#FF7096,#FF7096,,,reserved / not demonstrated
+--ad-color-signal-light-ink,shared / component,var(--ad-color-signal-700),var(--ad-color-signal-700),var(--ad-color-signal-700),#A12E58,#A12E58,#A12E58,,,reserved / not demonstrated
+--ad-color-slate-100,primitive,#E6E8EC,#E6E8EC,#E6E8EC,#E6E8EC,#E6E8EC,#E6E8EC,,,direct reference
+--ad-color-slate-300,primitive,#B7BECA,#B7BECA,#B7BECA,#B7BECA,#B7BECA,#B7BECA,,,direct reference
+--ad-color-slate-400,primitive,#9AA3B2,#9AA3B2,#9AA3B2,#9AA3B2,#9AA3B2,#9AA3B2,,,direct reference
+--ad-color-slate-500,primitive,#778394,#778394,#778394,#778394,#778394,#778394,,,direct reference
+--ad-color-slate-600,primitive,#566170,#566170,#566170,#566170,#566170,#566170,,,direct reference
+--ad-color-slate-700,primitive,#343B47,#343B47,#343B47,#343B47,#343B47,#343B47,,,direct reference
+--ad-color-slate-800,primitive,#222833,#222833,#222833,#222833,#222833,#222833,,,direct reference
+--ad-color-slate-850,primitive,#151923,#151923,#151923,#151923,#151923,#151923,,,direct reference
+--ad-color-slate-900,primitive,#11131A,#11131A,#11131A,#11131A,#11131A,#11131A,,,direct reference
+--ad-color-slate-925,primitive,#0F1115,#0F1115,#0F1115,#0F1115,#0F1115,#0F1115,,,direct reference
+--ad-color-slate-950,primitive,#080A12,#080A12,#080A12,#080A12,#080A12,#080A12,,,direct reference
+--ad-color-teal-400,primitive,#80C9C0,#80C9C0,#80C9C0,#80C9C0,#80C9C0,#80C9C0,,,alias dependency
+--ad-color-teal-700,primitive,#246D66,#246D66,#246D66,#246D66,#246D66,#246D66,,,alias dependency
+--ad-color-violet-400,primitive,#C8B8E3,#C8B8E3,#C8B8E3,#C8B8E3,#C8B8E3,#C8B8E3,,,alias dependency
+--ad-color-violet-700,primitive,#674C8C,#674C8C,#674C8C,#674C8C,#674C8C,#674C8C,,,alias dependency
+--ad-color-void,shared / component,var(--ad-color-carbon-950),var(--ad-color-carbon-950),var(--ad-color-carbon-950),#10110F,#10110F,#10110F,,,reserved / not demonstrated
+--ad-color-white,primitive,#FFFFFF,#FFFFFF,#FFFFFF,#FFFFFF,#FFFFFF,#FFFFFF,,,reserved / not demonstrated
+--ad-control-compact,primitive,2rem,2rem,2rem,2rem,2rem,2rem,,,alias dependency
+--ad-control-large,primitive,3.25rem,3.25rem,3.25rem,3.25rem,3.25rem,3.25rem,,,alias dependency
+--ad-control-medium,primitive,2.75rem,2.75rem,2.75rem,2.75rem,2.75rem,2.75rem,,,alias dependency
+--ad-control-min-target,primitive,24px,24px,24px,24px,24px,24px,,,reserved / not demonstrated
+--ad-control-small,primitive,2.5rem,2.5rem,2.5rem,2.5rem,2.5rem,2.5rem,,,reserved / not demonstrated
+--ad-control-touch,primitive,2.75rem,2.75rem,2.75rem,2.75rem,2.75rem,2.75rem,,,alias dependency
+--ad-dialog-bg,shared / component,var(--ad-role-surface),var(--ad-role-surface),var(--ad-role-surface),#FFFFFF,#262824,#11131A,,,direct reference
+--ad-dialog-max-width,shared / component,var(--ad-layout-container-narrow),var(--ad-layout-container-narrow),var(--ad-layout-container-narrow),44rem,44rem,44rem,,,direct reference
+--ad-dialog-pad,shared / component,var(--ad-space-24),var(--ad-space-24),var(--ad-space-24),1.5rem,1.5rem,1.5rem,,,direct reference
+--ad-dialog-radius,shared / component,var(--ad-semantic-popover-radius),var(--ad-semantic-popover-radius),var(--ad-semantic-popover-radius),4px,4px,4px,,,direct reference
+--ad-dialog-scrim,shared / component,var(--ad-role-scrim),var(--ad-role-scrim),var(--ad-role-scrim),"rgba(16, 17, 15, 0.62)","rgba(0, 0, 0, 0.72)","rgba(0, 0, 0, 0.72)",,,direct reference
+--ad-dialog-shadow,shared / component,var(--ad-role-shadow-high),var(--ad-role-shadow-high),var(--ad-role-shadow-high),"0 12px 32px rgba(0, 0, 0, 0.20)","0 12px 36px rgba(0, 0, 0, 0.48)","0 12px 36px rgba(0, 0, 0, 0.48)",,,direct reference
+--ad-ease-enter,primitive,"cubic-bezier(0, 0, 0.2, 1)","cubic-bezier(0, 0, 0.2, 1)","cubic-bezier(0, 0, 0.2, 1)","cubic-bezier(0, 0, 0.2, 1)","cubic-bezier(0, 0, 0.2, 1)","cubic-bezier(0, 0, 0.2, 1)",,,reserved / not demonstrated
+--ad-ease-exit,primitive,"cubic-bezier(0.4, 0, 1, 1)","cubic-bezier(0.4, 0, 1, 1)","cubic-bezier(0.4, 0, 1, 1)","cubic-bezier(0.4, 0, 1, 1)","cubic-bezier(0.4, 0, 1, 1)","cubic-bezier(0.4, 0, 1, 1)",,,reserved / not demonstrated
+--ad-ease-linear,primitive,linear,linear,linear,linear,linear,linear,,,reserved / not demonstrated
+--ad-ease-standard,primitive,"cubic-bezier(0.2, 0, 0, 1)","cubic-bezier(0.2, 0, 0, 1)","cubic-bezier(0.2, 0, 0, 1)","cubic-bezier(0.2, 0, 0, 1)","cubic-bezier(0.2, 0, 0, 1)","cubic-bezier(0.2, 0, 0, 1)",,,alias dependency
+--ad-field-bg,shared / component,var(--ad-role-surface),var(--ad-role-surface),var(--ad-role-surface),#FFFFFF,#262824,#11131A,,,direct reference
+--ad-field-error,shared / component,var(--ad-role-danger-line),var(--ad-role-danger-line),var(--ad-role-danger-line),#A02740,#F5A0A9,#F5A0A9,,,direct reference
+--ad-field-height,shared / component,var(--ad-semantic-control-height),var(--ad-semantic-control-height),var(--ad-semantic-control-height),2.75rem,2.75rem,2.75rem,,,direct reference
+--ad-field-ink,shared / component,var(--ad-role-ink),var(--ad-role-ink),var(--ad-role-ink),#181916,#F3F0E8,#E6E8EC,,,direct reference
+--ad-field-label-gap,shared / component,var(--ad-space-6),var(--ad-space-6),var(--ad-space-6),0.375rem,0.375rem,0.375rem,,,direct reference
+--ad-field-line,shared / component,var(--ad-role-line-strong),var(--ad-role-line-strong),var(--ad-role-line-strong),#77796F,#77796F,#778394,,,direct reference
+--ad-field-line-hover,shared / component,var(--ad-role-line-emphasis),var(--ad-role-line-emphasis),var(--ad-role-line-emphasis),#585B53,#B6B7AE,#B7BECA,,,direct reference
+--ad-field-pad-x,shared / component,var(--ad-space-12),var(--ad-space-12),var(--ad-space-12),0.75rem,0.75rem,0.75rem,,,direct reference
+--ad-field-placeholder,shared / component,var(--ad-role-ink-muted),var(--ad-role-ink-muted),var(--ad-role-ink-muted),#585B53,#A5A59A,#9AA3B2,,,direct reference
+--ad-field-radius,shared / component,var(--ad-semantic-control-radius),var(--ad-semantic-control-radius),var(--ad-semantic-control-radius),2px,2px,2px,,,direct reference
+--ad-font-display,primitive,"""Montserrat"", ""Helvetica Neue"", Helvetica, Arial, sans-serif","""Montserrat"", ""Helvetica Neue"", Helvetica, Arial, sans-serif","""Montserrat"", ""Helvetica Neue"", Helvetica, Arial, sans-serif","""Montserrat"", ""Helvetica Neue"", Helvetica, Arial, sans-serif","""Montserrat"", ""Helvetica Neue"", Helvetica, Arial, sans-serif","""Montserrat"", ""Helvetica Neue"", Helvetica, Arial, sans-serif",,,direct reference
+--ad-font-icon,primitive,"""Material Symbols Sharp""","""Material Symbols Sharp""","""Material Symbols Sharp""","""Material Symbols Sharp""","""Material Symbols Sharp""","""Material Symbols Sharp""",,,direct reference
+--ad-font-mono,primitive,"""IBM Plex Mono"", ""SFMono-Regular"", Consolas, monospace","""IBM Plex Mono"", ""SFMono-Regular"", Consolas, monospace","""IBM Plex Mono"", ""SFMono-Regular"", Consolas, monospace","""IBM Plex Mono"", ""SFMono-Regular"", Consolas, monospace","""IBM Plex Mono"", ""SFMono-Regular"", Consolas, monospace","""IBM Plex Mono"", ""SFMono-Regular"", Consolas, monospace",,,direct reference
+--ad-font-sans,primitive,"""Open Sans"", ""Helvetica Neue"", Helvetica, Arial, sans-serif","""Open Sans"", ""Helvetica Neue"", Helvetica, Arial, sans-serif","""Open Sans"", ""Helvetica Neue"", Helvetica, Arial, sans-serif","""Open Sans"", ""Helvetica Neue"", Helvetica, Arial, sans-serif","""Open Sans"", ""Helvetica Neue"", Helvetica, Arial, sans-serif","""Open Sans"", ""Helvetica Neue"", Helvetica, Arial, sans-serif",,,direct reference
+--ad-font-serif,primitive,"""Source Serif 4"", Georgia, serif","""Source Serif 4"", Georgia, serif","""Source Serif 4"", Georgia, serif","""Source Serif 4"", Georgia, serif","""Source Serif 4"", Georgia, serif","""Source Serif 4"", Georgia, serif",,,direct reference
+--ad-font-weight-bold,primitive,700,700,700,700,700,700,,,direct reference
+--ad-font-weight-medium,primitive,500,500,500,500,500,500,,,direct reference
+--ad-font-weight-regular,primitive,400,400,400,400,400,400,,,direct reference
+--ad-font-weight-semibold,primitive,600,600,600,600,600,600,,,direct reference
+--ad-geometry-angle-acute,primitive,60deg,60deg,60deg,60deg,60deg,60deg,,,direct reference
+--ad-geometry-angle-obtuse,primitive,120deg,120deg,120deg,120deg,120deg,120deg,,,reserved / not demonstrated
+--ad-geometry-angle-third,primitive,120deg,120deg,120deg,120deg,120deg,120deg,,,reserved / not demonstrated
+--ad-geometry-motif-ratio,primitive,3 / 2,3 / 2,3 / 2,3 / 2,3 / 2,3 / 2,,,direct reference
+--ad-geometry-motif-stroke,primitive,1.5px,1.5px,1.5px,1.5px,1.5px,1.5px,,,direct reference
+--ad-geometry-motif-stroke-strong,primitive,3px,3px,3px,3px,3px,3px,,,direct reference
+--ad-geometry-register-dot,primitive,0.375rem,0.375rem,0.375rem,0.375rem,0.375rem,0.375rem,,,reserved / not demonstrated
+--ad-geometry-register-gap,primitive,0.25rem,0.25rem,0.25rem,0.25rem,0.25rem,0.25rem,,,reserved / not demonstrated
+--ad-geometry-register-unit,primitive,0.75rem,0.75rem,0.75rem,0.75rem,0.75rem,0.75rem,,,reserved / not demonstrated
+--ad-geometry-symbol-opacity,primitive,0.18,0.18,0.18,0.18,0.18,0.18,,,reserved / not demonstrated
+--ad-graph-edge-dash-inferred,shared / component,6 3,6 3,6 3,6 3,6 3,6 3,,,direct reference
+--ad-graph-edge-dash-uncertain,shared / component,2 3,2 3,2 3,2 3,2 3,2 3,,,direct reference
+--ad-graph-edge-ink,shared / component,var(--ad-role-graph-edge),var(--ad-role-graph-edge),var(--ad-role-graph-edge),#77796F,#77796F,#778394,,,direct reference
+--ad-graph-edge-muted,shared / component,var(--ad-role-graph-edge-muted),var(--ad-role-graph-edge-muted),var(--ad-role-graph-edge-muted),#D8D5CA,#363833,#343B47,,,reserved / not demonstrated
+--ad-graph-edge-selected-width,shared / component,var(--ad-stroke-medium),var(--ad-stroke-medium),var(--ad-stroke-medium),2px,2px,2px,,,reserved / not demonstrated
+--ad-graph-edge-solid,shared / component,none,none,none,none,none,none,,,reserved / not demonstrated
+--ad-graph-edge-width,shared / component,var(--ad-stroke-hairline),var(--ad-stroke-hairline),var(--ad-stroke-hairline),1px,1px,1px,,,direct reference
+--ad-graph-label-font,shared / component,var(--ad-font-sans),var(--ad-font-sans),var(--ad-font-sans),"""Open Sans"", ""Helvetica Neue"", Helvetica, Arial, sans-serif","""Open Sans"", ""Helvetica Neue"", Helvetica, Arial, sans-serif","""Open Sans"", ""Helvetica Neue"", Helvetica, Arial, sans-serif",,,direct reference
+--ad-graph-label-ink,shared / component,var(--ad-role-graph-node-label),var(--ad-role-graph-node-label),var(--ad-role-graph-node-label),#181916,#F3F0E8,#E6E8EC,,,direct reference
+--ad-graph-label-size,shared / component,var(--ad-size-12),var(--ad-size-12),var(--ad-size-12),0.75rem,0.75rem,0.75rem,,,direct reference
+--ad-graph-node-bg,shared / component,var(--ad-role-graph-node-bg),var(--ad-role-graph-node-bg),var(--ad-role-graph-node-bg),#FFFFFF,#262824,#11131A,,,direct reference
+--ad-graph-node-line,shared / component,var(--ad-role-graph-node-line),var(--ad-role-graph-node-line),var(--ad-role-graph-node-line),#77796F,#77796F,#778394,,,direct reference
+--ad-graph-node-size,shared / component,12px,12px,12px,12px,12px,12px,,,reserved / not demonstrated
+--ad-graph-node-size-selected,shared / component,16px,16px,16px,16px,16px,16px,,,reserved / not demonstrated
+--ad-graph-node-stroke,shared / component,var(--ad-stroke-medium),var(--ad-stroke-medium),var(--ad-stroke-medium),2px,2px,2px,,,direct reference
+--ad-graph-selection-line,shared / component,var(--ad-role-graph-selection),var(--ad-role-graph-selection),var(--ad-role-graph-selection),#A12E58,#FF7096,#FF7096,,,direct reference
+--ad-icon-color,shared / component,var(--ad-role-ink-secondary),var(--ad-role-ink-secondary),var(--ad-role-ink-secondary),#585B53,#B6B7AE,#B7BECA,,,reserved / not demonstrated
+--ad-icon-fill-default,primitive,0,0,0,0,0,0,,,direct reference
+--ad-icon-fill-selected,primitive,1,1,1,1,1,1,,,direct reference
+--ad-icon-grade,primitive,0,0,0,0,0,0,,,direct reference
+--ad-icon-lg,primitive,24px,24px,24px,24px,24px,24px,,,direct reference
+--ad-icon-md,primitive,20px,20px,20px,20px,20px,20px,,,direct reference
+--ad-icon-optical-size,primitive,24,24,24,24,24,24,,,direct reference
+--ad-icon-sm,primitive,16px,16px,16px,16px,16px,16px,,,reserved / not demonstrated
+--ad-icon-stroke,primitive,1.5px,1.5px,1.5px,1.5px,1.5px,1.5px,,,direct reference
+--ad-icon-stroke-strong,primitive,2px,2px,2px,2px,2px,2px,,,reserved / not demonstrated
+--ad-icon-weight,primitive,400,400,400,400,400,400,,,direct reference
+--ad-icon-xl,primitive,32px,32px,32px,32px,32px,32px,,,reserved / not demonstrated
+--ad-icon-xs,primitive,12px,12px,12px,12px,12px,12px,,,reserved / not demonstrated
+--ad-layout-columns-desktop,primitive,12,12,12,12,12,12,,,alias dependency
+--ad-layout-columns-mobile,primitive,4,4,4,4,4,4,,,alias dependency
+--ad-layout-columns-tablet,primitive,8,8,8,8,8,8,,,alias dependency
+--ad-layout-container-narrow,primitive,44rem,44rem,44rem,44rem,44rem,44rem,,,direct reference
+--ad-layout-container-standard,primitive,76rem,76rem,76rem,76rem,76rem,76rem,,,direct reference
+--ad-layout-container-wide,primitive,96rem,96rem,96rem,96rem,96rem,96rem,,,direct reference
+--ad-layout-grid-gap-desktop,primitive,1.5rem,1.5rem,1.5rem,1.5rem,1.5rem,1.5rem,,,alias dependency
+--ad-layout-grid-gap-mobile,primitive,1rem,1rem,1rem,1rem,1rem,1rem,,,alias dependency
+--ad-layout-gutter-desktop,primitive,2rem,2rem,2rem,2rem,2rem,2rem,,,alias dependency
+--ad-layout-gutter-mobile,primitive,1rem,1rem,1rem,1rem,1rem,1rem,,,alias dependency
+--ad-layout-gutter-tablet,primitive,1.5rem,1.5rem,1.5rem,1.5rem,1.5rem,1.5rem,,,alias dependency
+--ad-layout-inspector,primitive,22rem,22rem,22rem,22rem,22rem,22rem,,,direct reference
+--ad-layout-measure,primitive,65ch,65ch,65ch,65ch,65ch,65ch,,,direct reference
+--ad-layout-measure-wide,primitive,75ch,75ch,75ch,75ch,75ch,75ch,,,direct reference
+--ad-layout-sidebar,primitive,16rem,16rem,16rem,16rem,16rem,16rem,,,reserved / not demonstrated
+--ad-leading-body,primitive,1.6,1.6,1.6,1.6,1.6,1.6,,,alias dependency
+--ad-leading-compact,primitive,1.35,1.35,1.35,1.35,1.35,1.35,,,alias dependency
+--ad-leading-display,primitive,1.04,1.04,1.04,1.04,1.04,1.04,,,direct reference
+--ad-leading-heading,primitive,1.16,1.16,1.16,1.16,1.16,1.16,,,direct reference
+--ad-leading-reading,primitive,1.7,1.7,1.7,1.7,1.7,1.7,,,alias dependency
+--ad-leading-ui,primitive,1.45,1.45,1.45,1.45,1.45,1.45,,,direct reference
+--ad-link-hover,shared / component,var(--ad-role-link-hover),var(--ad-role-link-hover),var(--ad-role-link-hover),#792443,#FFABC1,#FFABC1,,,direct reference
+--ad-link-ink,shared / component,var(--ad-role-link),var(--ad-role-link),var(--ad-role-link),#A12E58,#FF7096,#FF7096,,,direct reference
+--ad-link-visited,shared / component,var(--ad-role-link-visited),var(--ad-role-link-visited),var(--ad-role-link-visited),#674C8C,#C8B8E3,#C8B8E3,,,direct reference
+--ad-nav-active-ink,shared / component,var(--ad-role-ink),var(--ad-role-ink),var(--ad-role-ink),#181916,#F3F0E8,#E6E8EC,,,reserved / not demonstrated
+--ad-nav-active-line,shared / component,var(--ad-role-accent-text),var(--ad-role-accent-text),var(--ad-role-accent-text),#A12E58,#FF7096,#FF7096,,,reserved / not demonstrated
+--ad-nav-gap,shared / component,var(--ad-space-24),var(--ad-space-24),var(--ad-space-24),1.5rem,1.5rem,1.5rem,,,reserved / not demonstrated
+--ad-nav-height,shared / component,var(--ad-control-large),var(--ad-control-large),var(--ad-control-large),3.25rem,3.25rem,3.25rem,,,reserved / not demonstrated
+--ad-nav-ink,shared / component,var(--ad-role-ink-secondary),var(--ad-role-ink-secondary),var(--ad-role-ink-secondary),#585B53,#B6B7AE,#B7BECA,,,reserved / not demonstrated
+--ad-opacity-disabled,primitive,0.55,0.55,0.55,0.55,0.55,0.55,,,direct reference
+--ad-opacity-muted-image,primitive,0.8,0.8,0.8,0.8,0.8,0.8,,,reserved / not demonstrated
+--ad-opacity-opaque,primitive,1,1,1,1,1,1,,,reserved / not demonstrated
+--ad-opacity-overlay,primitive,0.62,0.62,0.62,0.62,0.62,0.62,,,reserved / not demonstrated
+--ad-opacity-subtle,primitive,0.08,0.08,0.08,0.08,0.08,0.08,,,reserved / not demonstrated
+--ad-panel-bg,shared / component,var(--ad-role-surface),var(--ad-role-surface),var(--ad-role-surface),#FFFFFF,#262824,#11131A,,,direct reference
+--ad-panel-line,shared / component,var(--ad-role-line),var(--ad-role-line),var(--ad-role-line),#D8D5CA,#363833,#343B47,,,direct reference
+--ad-panel-pad,shared / component,var(--ad-semantic-component-pad),var(--ad-semantic-component-pad),var(--ad-semantic-component-pad),1rem,1rem,1rem,,,direct reference
+--ad-panel-radius,shared / component,var(--ad-semantic-panel-radius),var(--ad-semantic-panel-radius),var(--ad-semantic-panel-radius),0,0,0,,,direct reference
+--ad-panel-shadow,shared / component,var(--ad-semantic-surface-shadow),var(--ad-semantic-surface-shadow),var(--ad-semantic-surface-shadow),none,none,none,,,direct reference
+--ad-popover-bg,shared / component,var(--ad-role-surface),var(--ad-role-surface),var(--ad-role-surface),#FFFFFF,#262824,#11131A,,,reserved / not demonstrated
+--ad-popover-line,shared / component,var(--ad-role-line-strong),var(--ad-role-line-strong),var(--ad-role-line-strong),#77796F,#77796F,#778394,,,reserved / not demonstrated
+--ad-popover-pad,shared / component,var(--ad-space-12),var(--ad-space-12),var(--ad-space-12),0.75rem,0.75rem,0.75rem,,,reserved / not demonstrated
+--ad-popover-radius,shared / component,var(--ad-semantic-popover-radius),var(--ad-semantic-popover-radius),var(--ad-semantic-popover-radius),4px,4px,4px,,,reserved / not demonstrated
+--ad-popover-shadow,shared / component,var(--ad-role-shadow-low),var(--ad-role-shadow-low),var(--ad-role-shadow-low),"0 2px 6px rgba(0, 0, 0, 0.12)","0 2px 8px rgba(0, 0, 0, 0.35)","0 2px 8px rgba(0, 0, 0, 0.35)",,,reserved / not demonstrated
+--ad-progress-fill,shared / component,var(--ad-role-accent-text),var(--ad-role-accent-text),var(--ad-role-accent-text),#A12E58,#FF7096,#FF7096,,,direct reference
+--ad-progress-height,shared / component,var(--ad-space-4),var(--ad-space-4),var(--ad-space-4),0.25rem,0.25rem,0.25rem,,,direct reference
+--ad-progress-radius,shared / component,var(--ad-radius-none),var(--ad-radius-none),var(--ad-radius-none),0,0,0,,,direct reference
+--ad-progress-track,shared / component,var(--ad-role-line),var(--ad-role-line),var(--ad-role-line),#D8D5CA,#363833,#343B47,,,direct reference
+--ad-radius-full,primitive,9999px,9999px,9999px,9999px,9999px,9999px,,,direct reference
+--ad-radius-lg,primitive,12px,12px,12px,12px,12px,12px,,,direct reference
+--ad-radius-md,primitive,8px,8px,8px,8px,8px,8px,,,direct reference
+--ad-radius-none,primitive,0,0,0,0,0,0,,,direct reference
+--ad-radius-sm,primitive,4px,4px,4px,4px,4px,4px,,,direct reference
+--ad-radius-xs,primitive,2px,2px,2px,2px,2px,2px,,,direct reference
+--ad-rail-active-bg,shared / component,var(--ad-role-selected),var(--ad-role-selected),var(--ad-role-selected),#FFE3EB,#421F30,#421F30,,,direct reference
+--ad-rail-active-ink,shared / component,var(--ad-role-ink),var(--ad-role-ink),var(--ad-role-ink),#181916,#F3F0E8,#E6E8EC,,,direct reference
+--ad-rail-active-line-width,shared / component,var(--ad-semantic-selection-width),var(--ad-semantic-selection-width),var(--ad-semantic-selection-width),2px,2px,2px,,,direct reference
+--ad-rail-active-marker,shared / component,var(--ad-semantic-selection-marker),var(--ad-semantic-selection-marker),var(--ad-semantic-selection-marker),#A12E58,#FF7096,#FF7096,,,direct reference
+--ad-rail-bg,shared / component,var(--ad-role-surface-subtle),var(--ad-role-surface-subtle),var(--ad-role-surface-subtle),#E8E5DB,#10110F,#0F1115,,,direct reference
+--ad-rail-gap,shared / component,var(--ad-space-8),var(--ad-space-8),var(--ad-space-8),0.5rem,0.5rem,0.5rem,,,direct reference
+--ad-rail-hover-bg,shared / component,var(--ad-role-surface-hover),var(--ad-role-surface-hover),var(--ad-role-surface-hover),#E8E5DB,#363833,#151923,,,direct reference
+--ad-rail-icon-size,shared / component,var(--ad-icon-lg),var(--ad-icon-lg),var(--ad-icon-lg),24px,24px,24px,,,direct reference
+--ad-rail-ink,shared / component,var(--ad-role-ink-secondary),var(--ad-role-ink-secondary),var(--ad-role-ink-secondary),#585B53,#B6B7AE,#B7BECA,,,direct reference
+--ad-rail-item-height,shared / component,var(--ad-control-touch),var(--ad-control-touch),var(--ad-control-touch),2.75rem,2.75rem,2.75rem,,,direct reference
+--ad-rail-line,shared / component,var(--ad-role-line),var(--ad-role-line),var(--ad-role-line),#D8D5CA,#363833,#343B47,,,direct reference
+--ad-rail-mobile-height,shared / component,var(--ad-control-touch),var(--ad-control-touch),var(--ad-control-touch),2.75rem,2.75rem,2.75rem,,,direct reference
+--ad-rail-pad,shared / component,var(--ad-space-6),var(--ad-space-6),var(--ad-space-6),0.375rem,0.375rem,0.375rem,,,direct reference
+--ad-rail-radius,shared / component,var(--ad-radius-xs),var(--ad-radius-xs),var(--ad-radius-xs),2px,2px,2px,,,direct reference
+--ad-rail-width-collapsed,shared / component,3.5rem,3.5rem,3.5rem,3.5rem,3.5rem,3.5rem,,,direct reference
+--ad-rail-width-expanded,shared / component,16rem,16rem,16rem,16rem,16rem,16rem,,,direct reference
+--ad-role-accent,semantic theme role,var(--ad-color-signal-400),var(--ad-color-signal-400),var(--ad-color-signal-400),#FF7096,#FF7096,#FF7096,,,direct reference
+--ad-role-accent-boundary,semantic theme role,var(--ad-color-signal-700),var(--ad-color-signal-400),var(--ad-color-signal-400),#A12E58,#FF7096,#FF7096,,,direct reference
+--ad-role-accent-subtle,semantic theme role,var(--ad-color-signal-100),var(--ad-color-signal-950),var(--ad-color-signal-950),#FFE3EB,#421F30,#421F30,,,reserved / not demonstrated
+--ad-role-accent-text,semantic theme role,var(--ad-color-signal-700),var(--ad-color-signal-400),var(--ad-color-signal-400),#A12E58,#FF7096,#FF7096,,,direct reference
+--ad-role-action,semantic theme role,var(--ad-color-carbon-900),var(--ad-color-paper-1),var(--ad-color-slate-100),#181916,#F3F0E8,#E6E8EC,,,direct reference
+--ad-role-action-hover,semantic theme role,var(--ad-color-graphite-700),var(--ad-color-paper-2),var(--ad-color-slate-300),#363833,#E8E5DB,#B7BECA,,,alias dependency
+--ad-role-action-ink,semantic theme role,var(--ad-color-paper-0),var(--ad-color-carbon-900),var(--ad-color-slate-950),#FFFFFF,#181916,#080A12,,,direct reference
+--ad-role-action-pressed,semantic theme role,var(--ad-color-graphite-600),var(--ad-color-paper-3),var(--ad-color-slate-400),#585B53,#D8D5CA,#9AA3B2,,,alias dependency
+--ad-role-canvas,semantic theme role,var(--ad-color-paper-1),var(--ad-color-carbon-900),var(--ad-color-slate-950),#F3F0E8,#181916,#080A12,,,direct reference
+--ad-role-chart-1,semantic theme role,var(--ad-color-signal-700),var(--ad-color-signal-400),var(--ad-color-signal-400),#A12E58,#FF7096,#FF7096,,,direct reference
+--ad-role-chart-2,semantic theme role,var(--ad-color-blue-700),var(--ad-color-blue-400),var(--ad-color-blue-400),#315F87,#A7C8E7,#A7C8E7,,,direct reference
+--ad-role-chart-3,semantic theme role,var(--ad-color-teal-700),var(--ad-color-teal-400),var(--ad-color-teal-400),#246D66,#80C9C0,#80C9C0,,,direct reference
+--ad-role-chart-4,semantic theme role,var(--ad-color-violet-700),var(--ad-color-violet-400),var(--ad-color-violet-400),#674C8C,#C8B8E3,#C8B8E3,,,direct reference
+--ad-role-chart-5,semantic theme role,var(--ad-color-amber-700),var(--ad-color-amber-400),var(--ad-color-amber-400),#79520D,#E9BF6D,#E9BF6D,,,reserved / not demonstrated
+--ad-role-chart-6,semantic theme role,var(--ad-color-graphite-600),var(--ad-color-alloy-300),var(--ad-color-slate-300),#585B53,#B6B7AE,#B7BECA,,,reserved / not demonstrated
+--ad-role-chart-axis,semantic theme role,var(--ad-color-graphite-600),var(--ad-color-alloy-300),var(--ad-color-slate-300),#585B53,#B6B7AE,#B7BECA,,,reserved / not demonstrated
+--ad-role-chart-grid,semantic theme role,var(--ad-color-paper-3),var(--ad-color-graphite-700),var(--ad-color-slate-700),#D8D5CA,#363833,#343B47,,,reserved / not demonstrated
+--ad-role-danger-line,semantic theme role,var(--ad-color-red-700),var(--ad-color-red-400),var(--ad-color-red-400),#A02740,#F5A0A9,#F5A0A9,,,alias dependency
+--ad-role-danger-surface,semantic theme role,var(--ad-color-red-100),var(--ad-color-red-950),var(--ad-color-red-950),#F8E0E3,#42222A,#42222A,,,direct reference
+--ad-role-danger-text,semantic theme role,var(--ad-color-red-700),var(--ad-color-red-400),var(--ad-color-red-400),#A02740,#F5A0A9,#F5A0A9,,,direct reference
+--ad-role-ether,semantic theme role,var(--ad-color-ether-400),var(--ad-color-ether-400),var(--ad-color-ether-400),#B895F4,#B895F4,#B895F4,,,reserved / not demonstrated
+--ad-role-ether-boundary,semantic theme role,var(--ad-color-ether-700),var(--ad-color-ether-400),var(--ad-color-ether-400),#6B479E,#B895F4,#B895F4,,,direct reference
+--ad-role-ether-ink,semantic theme role,var(--ad-color-carbon-900),var(--ad-color-carbon-900),var(--ad-color-carbon-900),#181916,#181916,#181916,,,reserved / not demonstrated
+--ad-role-ether-subtle,semantic theme role,var(--ad-color-ether-100),var(--ad-color-ether-950),var(--ad-color-ether-950),#E6D9FC,#302341,#302341,,,reserved / not demonstrated
+--ad-role-ether-text,semantic theme role,var(--ad-color-ether-700),var(--ad-color-ether-400),var(--ad-color-ether-400),#6B479E,#B895F4,#B895F4,,,direct reference
+--ad-role-focus,semantic theme role,var(--ad-color-blue-700),var(--ad-color-blue-400),var(--ad-color-blue-400),#315F87,#A7C8E7,#A7C8E7,,,direct reference
+--ad-role-graph-edge,semantic theme role,var(--ad-color-alloy-500),var(--ad-color-alloy-500),var(--ad-color-slate-500),#77796F,#77796F,#778394,,,alias dependency
+--ad-role-graph-edge-muted,semantic theme role,var(--ad-color-paper-3),var(--ad-color-graphite-700),var(--ad-color-slate-700),#D8D5CA,#363833,#343B47,,,alias dependency
+--ad-role-graph-node-bg,semantic theme role,var(--ad-color-paper-0),var(--ad-color-graphite-800),var(--ad-color-slate-900),#FFFFFF,#262824,#11131A,,,alias dependency
+--ad-role-graph-node-label,semantic theme role,var(--ad-color-carbon-900),var(--ad-color-paper-1),var(--ad-color-slate-100),#181916,#F3F0E8,#E6E8EC,,,alias dependency
+--ad-role-graph-node-line,semantic theme role,var(--ad-color-alloy-500),var(--ad-color-alloy-500),var(--ad-color-slate-500),#77796F,#77796F,#778394,,,alias dependency
+--ad-role-graph-selection,semantic theme role,var(--ad-color-signal-700),var(--ad-color-signal-400),var(--ad-color-signal-400),#A12E58,#FF7096,#FF7096,,,alias dependency
+--ad-role-info-line,semantic theme role,var(--ad-color-blue-700),var(--ad-color-blue-400),var(--ad-color-blue-400),#315F87,#A7C8E7,#A7C8E7,,,direct reference
+--ad-role-info-surface,semantic theme role,var(--ad-color-blue-100),var(--ad-color-blue-950),var(--ad-color-blue-950),#DFEAF3,#203445,#203445,,,direct reference
+--ad-role-info-text,semantic theme role,var(--ad-color-blue-700),var(--ad-color-blue-400),var(--ad-color-blue-400),#315F87,#A7C8E7,#A7C8E7,,,direct reference
+--ad-role-ink,semantic theme role,var(--ad-color-carbon-900),var(--ad-color-paper-1),var(--ad-color-slate-100),#181916,#F3F0E8,#E6E8EC,,,direct reference
+--ad-role-ink-disabled,semantic theme role,var(--ad-color-alloy-500),var(--ad-color-alloy-500),var(--ad-color-slate-500),#77796F,#77796F,#778394,,,reserved / not demonstrated
+--ad-role-ink-inverse,semantic theme role,var(--ad-color-paper-1),var(--ad-color-carbon-900),var(--ad-color-slate-950),#F3F0E8,#181916,#080A12,,,direct reference
+--ad-role-ink-muted,semantic theme role,var(--ad-color-graphite-600),var(--ad-color-alloy-400),var(--ad-color-slate-400),#585B53,#A5A59A,#9AA3B2,,,alias dependency
+--ad-role-ink-secondary,semantic theme role,var(--ad-color-graphite-600),var(--ad-color-alloy-300),var(--ad-color-slate-300),#585B53,#B6B7AE,#B7BECA,,,direct reference
+--ad-role-line,semantic theme role,var(--ad-color-paper-3),var(--ad-color-graphite-700),var(--ad-color-slate-700),#D8D5CA,#363833,#343B47,,,direct reference
+--ad-role-line-emphasis,semantic theme role,var(--ad-color-graphite-600),var(--ad-color-alloy-300),var(--ad-color-slate-300),#585B53,#B6B7AE,#B7BECA,,,direct reference
+--ad-role-line-strong,semantic theme role,var(--ad-color-alloy-500),var(--ad-color-alloy-500),var(--ad-color-slate-500),#77796F,#77796F,#778394,,,direct reference
+--ad-role-link,semantic theme role,var(--ad-color-signal-700),var(--ad-color-signal-400),var(--ad-color-signal-400),#A12E58,#FF7096,#FF7096,,,alias dependency
+--ad-role-link-hover,semantic theme role,var(--ad-color-signal-800),var(--ad-color-signal-300),var(--ad-color-signal-300),#792443,#FFABC1,#FFABC1,,,alias dependency
+--ad-role-link-visited,semantic theme role,var(--ad-color-violet-700),var(--ad-color-violet-400),var(--ad-color-violet-400),#674C8C,#C8B8E3,#C8B8E3,,,alias dependency
+--ad-role-nav-active-marker,semantic theme role,var(--ad-color-signal-700),var(--ad-color-signal-400),var(--ad-color-signal-400),#A12E58,#FF7096,#FF7096,,,reserved / not demonstrated
+--ad-role-scrim,semantic theme role,"rgba(16, 17, 15, 0.62)","rgba(0, 0, 0, 0.72)","rgba(0, 0, 0, 0.72)","rgba(16, 17, 15, 0.62)","rgba(0, 0, 0, 0.72)","rgba(0, 0, 0, 0.72)",,,alias dependency
+--ad-role-selected,semantic theme role,var(--ad-color-signal-100),var(--ad-color-signal-950),var(--ad-color-signal-950),#FFE3EB,#421F30,#421F30,,,direct reference
+--ad-role-selection-ink,semantic theme role,var(--ad-color-carbon-900),var(--ad-color-paper-1),var(--ad-color-slate-100),#181916,#F3F0E8,#E6E8EC,,,direct reference
+--ad-role-shadow-high,semantic theme role,var(--ad-shadow-high),var(--ad-shadow-dark-high),var(--ad-shadow-dark-high),"0 12px 32px rgba(0, 0, 0, 0.20)","0 12px 36px rgba(0, 0, 0, 0.48)","0 12px 36px rgba(0, 0, 0, 0.48)",,,alias dependency
+--ad-role-shadow-low,semantic theme role,var(--ad-shadow-low),var(--ad-shadow-dark-low),var(--ad-shadow-dark-low),"0 2px 6px rgba(0, 0, 0, 0.12)","0 2px 8px rgba(0, 0, 0, 0.35)","0 2px 8px rgba(0, 0, 0, 0.35)",,,alias dependency
+--ad-role-signal-action,semantic theme role,var(--ad-color-signal-400),var(--ad-color-signal-400),var(--ad-color-signal-400),#FF7096,#FF7096,#FF7096,,,direct reference
+--ad-role-signal-hover,semantic theme role,var(--ad-color-signal-300),var(--ad-color-signal-300),var(--ad-color-signal-300),#FFABC1,#FFABC1,#FFABC1,,,alias dependency
+--ad-role-signal-ink,semantic theme role,var(--ad-color-carbon-900),var(--ad-color-carbon-900),var(--ad-color-carbon-900),#181916,#181916,#181916,,,direct reference
+--ad-role-signal-pressed,semantic theme role,var(--ad-color-signal-500),var(--ad-color-signal-500),var(--ad-color-signal-500),#F25A84,#F25A84,#F25A84,,,alias dependency
+--ad-role-success-line,semantic theme role,var(--ad-color-green-700),var(--ad-color-green-400),var(--ad-color-green-400),#31633C,#9AC9A2,#9AC9A2,,,reserved / not demonstrated
+--ad-role-success-surface,semantic theme role,var(--ad-color-green-100),var(--ad-color-green-950),var(--ad-color-green-950),#E1EFE3,#1D3323,#1D3323,,,direct reference
+--ad-role-success-text,semantic theme role,var(--ad-color-green-700),var(--ad-color-green-400),var(--ad-color-green-400),#31633C,#9AC9A2,#9AC9A2,,,direct reference
+--ad-role-surface,semantic theme role,var(--ad-color-paper-0),var(--ad-color-graphite-800),var(--ad-color-slate-900),#FFFFFF,#262824,#11131A,,,direct reference
+--ad-role-surface-hover,semantic theme role,var(--ad-color-paper-2),var(--ad-color-graphite-700),var(--ad-color-slate-850),#E8E5DB,#363833,#151923,,,direct reference
+--ad-role-surface-inverse,semantic theme role,var(--ad-color-carbon-900),var(--ad-color-paper-1),var(--ad-color-slate-100),#181916,#F3F0E8,#E6E8EC,,,direct reference
+--ad-role-surface-pressed,semantic theme role,var(--ad-color-paper-3),var(--ad-color-graphite-600),var(--ad-color-slate-800),#D8D5CA,#585B53,#222833,,,direct reference
+--ad-role-surface-subtle,semantic theme role,var(--ad-color-paper-2),var(--ad-color-carbon-950),var(--ad-color-slate-925),#E8E5DB,#10110F,#0F1115,,,direct reference
+--ad-role-warning-line,semantic theme role,var(--ad-color-amber-700),var(--ad-color-amber-400),var(--ad-color-amber-400),#79520D,#E9BF6D,#E9BF6D,,,reserved / not demonstrated
+--ad-role-warning-surface,semantic theme role,var(--ad-color-amber-100),var(--ad-color-amber-950),var(--ad-color-amber-950),#F7EACB,#3D3019,#3D3019,,,direct reference
+--ad-role-warning-text,semantic theme role,var(--ad-color-amber-700),var(--ad-color-amber-400),var(--ad-color-amber-400),#79520D,#E9BF6D,#E9BF6D,,,direct reference
+--ad-semantic-columns,shared / component,var(--ad-layout-columns-mobile),var(--ad-layout-columns-mobile),var(--ad-layout-columns-mobile),4,4,4,,,reserved / not demonstrated
+--ad-semantic-component-pad,shared / component,var(--ad-space-16),var(--ad-space-16),var(--ad-space-16),1rem,1rem,1rem,var(--ad-space-12),var(--ad-space-24),direct reference
+--ad-semantic-control-height,shared / component,var(--ad-control-medium),var(--ad-control-medium),var(--ad-control-medium),2.75rem,2.75rem,2.75rem,var(--ad-control-compact),var(--ad-control-large),alias dependency
+--ad-semantic-control-radius,shared / component,var(--ad-radius-xs),var(--ad-radius-xs),var(--ad-radius-xs),2px,2px,2px,,,alias dependency
+--ad-semantic-focus-offset,shared / component,var(--ad-space-2),var(--ad-space-2),var(--ad-space-2),0.125rem,0.125rem,0.125rem,,,direct reference
+--ad-semantic-focus-width,shared / component,var(--ad-stroke-medium),var(--ad-stroke-medium),var(--ad-stroke-medium),2px,2px,2px,,,direct reference
+--ad-semantic-grid-gap,shared / component,var(--ad-layout-grid-gap-mobile),var(--ad-layout-grid-gap-mobile),var(--ad-layout-grid-gap-mobile),1rem,1rem,1rem,,,reserved / not demonstrated
+--ad-semantic-group-gap,shared / component,var(--ad-space-32),var(--ad-space-32),var(--ad-space-32),2rem,2rem,2rem,var(--ad-space-24),var(--ad-space-48),direct reference
+--ad-semantic-gutter,shared / component,var(--ad-layout-gutter-mobile),var(--ad-layout-gutter-mobile),var(--ad-layout-gutter-mobile),1rem,1rem,1rem,,,direct reference
+--ad-semantic-inline-gap,shared / component,var(--ad-space-8),var(--ad-space-8),var(--ad-space-8),0.5rem,0.5rem,0.5rem,,,direct reference
+--ad-semantic-motif-ink,shared / component,var(--ad-role-ink-secondary),var(--ad-role-ink-secondary),var(--ad-role-ink-secondary),#585B53,#B6B7AE,#B7BECA,,,direct reference
+--ad-semantic-motif-signal,shared / component,var(--ad-role-accent-boundary),var(--ad-role-accent-boundary),var(--ad-role-accent-boundary),#A12E58,#FF7096,#FF7096,,,direct reference
+--ad-semantic-motif-stroke,shared / component,var(--ad-geometry-motif-stroke),var(--ad-geometry-motif-stroke),var(--ad-geometry-motif-stroke),1.5px,1.5px,1.5px,,,reserved / not demonstrated
+--ad-semantic-panel-radius,shared / component,var(--ad-radius-none),var(--ad-radius-none),var(--ad-radius-none),0,0,0,,,alias dependency
+--ad-semantic-popover-radius,shared / component,var(--ad-radius-sm),var(--ad-radius-sm),var(--ad-radius-sm),4px,4px,4px,,,alias dependency
+--ad-semantic-rule-accent-thickness,shared / component,var(--ad-stroke-heavy),var(--ad-stroke-heavy),var(--ad-stroke-heavy),4px,4px,4px,,,direct reference
+--ad-semantic-rule-accent-width,shared / component,var(--ad-space-32),var(--ad-space-32),var(--ad-space-32),2rem,2rem,2rem,,,direct reference
+--ad-semantic-section-gap,shared / component,var(--ad-space-80),var(--ad-space-80),var(--ad-space-80),5rem,5rem,5rem,var(--ad-space-48),var(--ad-space-112),direct reference
+--ad-semantic-selection-marker,shared / component,var(--ad-role-accent-boundary),var(--ad-role-accent-boundary),var(--ad-role-accent-boundary),#A12E58,#FF7096,#FF7096,,,direct reference
+--ad-semantic-selection-width,shared / component,var(--ad-stroke-medium),var(--ad-stroke-medium),var(--ad-stroke-medium),2px,2px,2px,,,direct reference
+--ad-semantic-stack-gap,shared / component,var(--ad-space-16),var(--ad-space-16),var(--ad-space-16),1rem,1rem,1rem,var(--ad-space-12),var(--ad-space-24),direct reference
+--ad-semantic-surface-shadow,shared / component,var(--ad-shadow-none),var(--ad-shadow-none),var(--ad-shadow-none),none,none,none,,,alias dependency
+--ad-semantic-target-min,shared / component,var(--ad-control-touch),var(--ad-control-touch),var(--ad-control-touch),2.75rem,2.75rem,2.75rem,var(--ad-control-compact),var(--ad-control-large),direct reference
+--ad-semantic-transition-duration,shared / component,var(--ad-time-normal),var(--ad-time-normal),var(--ad-time-normal),160ms,160ms,160ms,,,direct reference
+--ad-semantic-transition-ease,shared / component,var(--ad-ease-standard),var(--ad-ease-standard),var(--ad-ease-standard),"cubic-bezier(0.2, 0, 0, 1)","cubic-bezier(0.2, 0, 0, 1)","cubic-bezier(0.2, 0, 0, 1)",,,direct reference
+--ad-shadow-dark-high,primitive,"0 12px 36px rgba(0, 0, 0, 0.48)","0 12px 36px rgba(0, 0, 0, 0.48)","0 12px 36px rgba(0, 0, 0, 0.48)","0 12px 36px rgba(0, 0, 0, 0.48)","0 12px 36px rgba(0, 0, 0, 0.48)","0 12px 36px rgba(0, 0, 0, 0.48)",,,alias dependency
+--ad-shadow-dark-low,primitive,"0 2px 8px rgba(0, 0, 0, 0.35)","0 2px 8px rgba(0, 0, 0, 0.35)","0 2px 8px rgba(0, 0, 0, 0.35)","0 2px 8px rgba(0, 0, 0, 0.35)","0 2px 8px rgba(0, 0, 0, 0.35)","0 2px 8px rgba(0, 0, 0, 0.35)",,,alias dependency
+--ad-shadow-high,primitive,"0 12px 32px rgba(0, 0, 0, 0.20)","0 12px 32px rgba(0, 0, 0, 0.20)","0 12px 32px rgba(0, 0, 0, 0.20)","0 12px 32px rgba(0, 0, 0, 0.20)","0 12px 32px rgba(0, 0, 0, 0.20)","0 12px 32px rgba(0, 0, 0, 0.20)",,,alias dependency
+--ad-shadow-low,primitive,"0 2px 6px rgba(0, 0, 0, 0.12)","0 2px 6px rgba(0, 0, 0, 0.12)","0 2px 6px rgba(0, 0, 0, 0.12)","0 2px 6px rgba(0, 0, 0, 0.12)","0 2px 6px rgba(0, 0, 0, 0.12)","0 2px 6px rgba(0, 0, 0, 0.12)",,,alias dependency
+--ad-shadow-none,primitive,none,none,none,none,none,none,,,alias dependency
+--ad-size-11,primitive,0.6875rem,0.6875rem,0.6875rem,0.6875rem,0.6875rem,0.6875rem,,,reserved / not demonstrated
+--ad-size-12,primitive,0.75rem,0.75rem,0.75rem,0.75rem,0.75rem,0.75rem,,,direct reference
+--ad-size-13,primitive,0.8125rem,0.8125rem,0.8125rem,0.8125rem,0.8125rem,0.8125rem,,,direct reference
+--ad-size-14,primitive,0.875rem,0.875rem,0.875rem,0.875rem,0.875rem,0.875rem,,,direct reference
+--ad-size-16,primitive,1rem,1rem,1rem,1rem,1rem,1rem,,,direct reference
+--ad-size-18,primitive,1.125rem,1.125rem,1.125rem,1.125rem,1.125rem,1.125rem,,,alias dependency
+--ad-size-20,primitive,1.25rem,1.25rem,1.25rem,1.25rem,1.25rem,1.25rem,,,alias dependency
+--ad-size-24,primitive,1.5rem,1.5rem,1.5rem,1.5rem,1.5rem,1.5rem,,,direct reference
+--ad-size-28,primitive,1.75rem,1.75rem,1.75rem,1.75rem,1.75rem,1.75rem,,,reserved / not demonstrated
+--ad-size-32,primitive,2rem,2rem,2rem,2rem,2rem,2rem,,,alias dependency
+--ad-size-40,primitive,2.5rem,2.5rem,2.5rem,2.5rem,2.5rem,2.5rem,,,direct reference
+--ad-size-48,primitive,3rem,3rem,3rem,3rem,3rem,3rem,,,direct reference
+--ad-size-64,primitive,4rem,4rem,4rem,4rem,4rem,4rem,,,alias dependency
+--ad-size-80,primitive,5rem,5rem,5rem,5rem,5rem,5rem,,,reserved / not demonstrated
+--ad-size-96,primitive,6rem,6rem,6rem,6rem,6rem,6rem,,,reserved / not demonstrated
+--ad-space-0,primitive,0,0,0,0,0,0,,,direct reference
+--ad-space-112,primitive,7rem,7rem,7rem,7rem,7rem,7rem,,,direct reference
+--ad-space-12,primitive,0.75rem,0.75rem,0.75rem,0.75rem,0.75rem,0.75rem,,,direct reference
+--ad-space-128,primitive,8rem,8rem,8rem,8rem,8rem,8rem,,,direct reference
+--ad-space-16,primitive,1rem,1rem,1rem,1rem,1rem,1rem,,,direct reference
+--ad-space-160,primitive,10rem,10rem,10rem,10rem,10rem,10rem,,,direct reference
+--ad-space-2,primitive,0.125rem,0.125rem,0.125rem,0.125rem,0.125rem,0.125rem,,,direct reference
+--ad-space-20,primitive,1.25rem,1.25rem,1.25rem,1.25rem,1.25rem,1.25rem,,,direct reference
+--ad-space-24,primitive,1.5rem,1.5rem,1.5rem,1.5rem,1.5rem,1.5rem,,,direct reference
+--ad-space-32,primitive,2rem,2rem,2rem,2rem,2rem,2rem,,,direct reference
+--ad-space-4,primitive,0.25rem,0.25rem,0.25rem,0.25rem,0.25rem,0.25rem,,,direct reference
+--ad-space-40,primitive,2.5rem,2.5rem,2.5rem,2.5rem,2.5rem,2.5rem,,,direct reference
+--ad-space-48,primitive,3rem,3rem,3rem,3rem,3rem,3rem,,,direct reference
+--ad-space-56,primitive,3.5rem,3.5rem,3.5rem,3.5rem,3.5rem,3.5rem,,,direct reference
+--ad-space-6,primitive,0.375rem,0.375rem,0.375rem,0.375rem,0.375rem,0.375rem,,,direct reference
+--ad-space-64,primitive,4rem,4rem,4rem,4rem,4rem,4rem,,,direct reference
+--ad-space-8,primitive,0.5rem,0.5rem,0.5rem,0.5rem,0.5rem,0.5rem,,,direct reference
+--ad-space-80,primitive,5rem,5rem,5rem,5rem,5rem,5rem,,,direct reference
+--ad-space-96,primitive,6rem,6rem,6rem,6rem,6rem,6rem,,,direct reference
+--ad-stroke-hairline,primitive,1px,1px,1px,1px,1px,1px,,,direct reference
+--ad-stroke-heavy,primitive,4px,4px,4px,4px,4px,4px,,,direct reference
+--ad-stroke-medium,primitive,2px,2px,2px,2px,2px,2px,,,direct reference
+--ad-table-head-bg,shared / component,var(--ad-role-surface-subtle),var(--ad-role-surface-subtle),var(--ad-role-surface-subtle),#E8E5DB,#10110F,#0F1115,,,direct reference
+--ad-table-hover,shared / component,var(--ad-role-surface-hover),var(--ad-role-surface-hover),var(--ad-role-surface-hover),#E8E5DB,#363833,#151923,,,direct reference
+--ad-table-line,shared / component,var(--ad-role-line),var(--ad-role-line),var(--ad-role-line),#D8D5CA,#363833,#343B47,,,direct reference
+--ad-table-numeric-font,shared / component,var(--ad-font-mono),var(--ad-font-mono),var(--ad-font-mono),"""IBM Plex Mono"", ""SFMono-Regular"", Consolas, monospace","""IBM Plex Mono"", ""SFMono-Regular"", Consolas, monospace","""IBM Plex Mono"", ""SFMono-Regular"", Consolas, monospace",,,direct reference
+--ad-table-pad-x,shared / component,var(--ad-space-12),var(--ad-space-12),var(--ad-space-12),0.75rem,0.75rem,0.75rem,,,direct reference
+--ad-table-row-height,shared / component,var(--ad-semantic-control-height),var(--ad-semantic-control-height),var(--ad-semantic-control-height),2.75rem,2.75rem,2.75rem,,,direct reference
+--ad-table-selected,shared / component,var(--ad-role-selected),var(--ad-role-selected),var(--ad-role-selected),#FFE3EB,#421F30,#421F30,,,reserved / not demonstrated
+--ad-time-enter,primitive,320ms,320ms,320ms,320ms,320ms,320ms,,,reserved / not demonstrated
+--ad-time-fast,primitive,100ms,100ms,100ms,100ms,100ms,100ms,,,reserved / not demonstrated
+--ad-time-instant,primitive,0ms,0ms,0ms,0ms,0ms,0ms,,,alias dependency
+--ad-time-normal,primitive,160ms,160ms,160ms,160ms,160ms,160ms,,,alias dependency
+--ad-time-slow,primitive,240ms,240ms,240ms,240ms,240ms,240ms,,,reserved / not demonstrated
+--ad-tooltip-bg,shared / component,var(--ad-role-surface-inverse),var(--ad-role-surface-inverse),var(--ad-role-surface-inverse),#181916,#F3F0E8,#E6E8EC,,,reserved / not demonstrated
+--ad-tooltip-ink,shared / component,var(--ad-role-ink-inverse),var(--ad-role-ink-inverse),var(--ad-role-ink-inverse),#F3F0E8,#181916,#080A12,,,reserved / not demonstrated
+--ad-tooltip-pad,shared / component,var(--ad-space-8),var(--ad-space-8),var(--ad-space-8),0.5rem,0.5rem,0.5rem,,,reserved / not demonstrated
+--ad-tooltip-radius,shared / component,var(--ad-radius-xs),var(--ad-radius-xs),var(--ad-radius-xs),2px,2px,2px,,,reserved / not demonstrated
+--ad-tooltip-size,shared / component,var(--ad-size-12),var(--ad-size-12),var(--ad-size-12),0.75rem,0.75rem,0.75rem,,,reserved / not demonstrated
+--ad-tracking-display,primitive,-0.025em,-0.025em,-0.025em,-0.025em,-0.025em,-0.025em,,,direct reference
+--ad-tracking-heading,primitive,-0.025em,-0.025em,-0.025em,-0.025em,-0.025em,-0.025em,,,direct reference
+--ad-tracking-label,primitive,0.055em,0.055em,0.055em,0.055em,0.055em,0.055em,,,direct reference
+--ad-tracking-mono,primitive,0em,0em,0em,0em,0em,0em,,,direct reference
+--ad-tracking-normal,primitive,0em,0em,0em,0em,0em,0em,,,alias dependency
+--ad-type-body-family,shared / component,var(--ad-font-sans),var(--ad-font-sans),var(--ad-font-sans),"""Open Sans"", ""Helvetica Neue"", Helvetica, Arial, sans-serif","""Open Sans"", ""Helvetica Neue"", Helvetica, Arial, sans-serif","""Open Sans"", ""Helvetica Neue"", Helvetica, Arial, sans-serif",,,direct reference
+--ad-type-body-leading,shared / component,var(--ad-leading-body),var(--ad-leading-body),var(--ad-leading-body),1.6,1.6,1.6,var(--ad-leading-ui),,direct reference
+--ad-type-body-size,shared / component,var(--ad-size-16),var(--ad-size-16),var(--ad-size-16),1rem,1rem,1rem,var(--ad-size-14),var(--ad-size-18),direct reference
+--ad-type-body-sm-family,shared / component,var(--ad-font-sans),var(--ad-font-sans),var(--ad-font-sans),"""Open Sans"", ""Helvetica Neue"", Helvetica, Arial, sans-serif","""Open Sans"", ""Helvetica Neue"", Helvetica, Arial, sans-serif","""Open Sans"", ""Helvetica Neue"", Helvetica, Arial, sans-serif",,,direct reference
+--ad-type-body-sm-leading,shared / component,var(--ad-leading-ui),var(--ad-leading-ui),var(--ad-leading-ui),1.45,1.45,1.45,,,direct reference
+--ad-type-body-sm-size,shared / component,var(--ad-size-14),var(--ad-size-14),var(--ad-size-14),0.875rem,0.875rem,0.875rem,,,direct reference
+--ad-type-body-sm-tracking,shared / component,var(--ad-tracking-normal),var(--ad-tracking-normal),var(--ad-tracking-normal),0em,0em,0em,,,direct reference
+--ad-type-body-sm-weight,shared / component,var(--ad-font-weight-regular),var(--ad-font-weight-regular),var(--ad-font-weight-regular),400,400,400,,,direct reference
+--ad-type-body-tracking,shared / component,var(--ad-tracking-normal),var(--ad-tracking-normal),var(--ad-tracking-normal),0em,0em,0em,,,direct reference
+--ad-type-body-weight,shared / component,var(--ad-font-weight-regular),var(--ad-font-weight-regular),var(--ad-font-weight-regular),400,400,400,,,direct reference
+--ad-type-caption-family,shared / component,var(--ad-font-sans),var(--ad-font-sans),var(--ad-font-sans),"""Open Sans"", ""Helvetica Neue"", Helvetica, Arial, sans-serif","""Open Sans"", ""Helvetica Neue"", Helvetica, Arial, sans-serif","""Open Sans"", ""Helvetica Neue"", Helvetica, Arial, sans-serif",,,direct reference
+--ad-type-caption-leading,shared / component,var(--ad-leading-ui),var(--ad-leading-ui),var(--ad-leading-ui),1.45,1.45,1.45,,,direct reference
+--ad-type-caption-size,shared / component,var(--ad-size-12),var(--ad-size-12),var(--ad-size-12),0.75rem,0.75rem,0.75rem,,,direct reference
+--ad-type-caption-tracking,shared / component,var(--ad-tracking-normal),var(--ad-tracking-normal),var(--ad-tracking-normal),0em,0em,0em,,,direct reference
+--ad-type-caption-weight,shared / component,var(--ad-font-weight-regular),var(--ad-font-weight-regular),var(--ad-font-weight-regular),400,400,400,,,direct reference
+--ad-type-code-family,shared / component,var(--ad-font-mono),var(--ad-font-mono),var(--ad-font-mono),"""IBM Plex Mono"", ""SFMono-Regular"", Consolas, monospace","""IBM Plex Mono"", ""SFMono-Regular"", Consolas, monospace","""IBM Plex Mono"", ""SFMono-Regular"", Consolas, monospace",,,direct reference
+--ad-type-code-leading,shared / component,var(--ad-leading-body),var(--ad-leading-body),var(--ad-leading-body),1.6,1.6,1.6,,,direct reference
+--ad-type-code-size,shared / component,var(--ad-size-14),var(--ad-size-14),var(--ad-size-14),0.875rem,0.875rem,0.875rem,,,direct reference
+--ad-type-code-tracking,shared / component,var(--ad-tracking-mono),var(--ad-tracking-mono),var(--ad-tracking-mono),0em,0em,0em,,,direct reference
+--ad-type-code-weight,shared / component,var(--ad-font-weight-regular),var(--ad-font-weight-regular),var(--ad-font-weight-regular),400,400,400,,,direct reference
+--ad-type-display-family,shared / component,var(--ad-font-display),var(--ad-font-display),var(--ad-font-display),"""Montserrat"", ""Helvetica Neue"", Helvetica, Arial, sans-serif","""Montserrat"", ""Helvetica Neue"", Helvetica, Arial, sans-serif","""Montserrat"", ""Helvetica Neue"", Helvetica, Arial, sans-serif",,,direct reference
+--ad-type-display-fluid,shared / component,"clamp(2.5rem, 6vw, 5rem)","clamp(2.5rem, 6vw, 5rem)","clamp(2.5rem, 6vw, 5rem)","clamp(2.5rem, 6vw, 5rem)","clamp(2.5rem, 6vw, 5rem)","clamp(2.5rem, 6vw, 5rem)",,,direct reference
+--ad-type-display-leading,shared / component,var(--ad-leading-display),var(--ad-leading-display),var(--ad-leading-display),1.04,1.04,1.04,,,direct reference
+--ad-type-display-size,shared / component,var(--ad-size-64),var(--ad-size-64),var(--ad-size-64),4rem,4rem,4rem,,,direct reference
+--ad-type-display-tracking,shared / component,var(--ad-tracking-display),var(--ad-tracking-display),var(--ad-tracking-display),-0.025em,-0.025em,-0.025em,,,direct reference
+--ad-type-display-weight,shared / component,var(--ad-font-weight-bold),var(--ad-font-weight-bold),var(--ad-font-weight-bold),700,700,700,,,direct reference
+--ad-type-h1-family,shared / component,var(--ad-font-display),var(--ad-font-display),var(--ad-font-display),"""Montserrat"", ""Helvetica Neue"", Helvetica, Arial, sans-serif","""Montserrat"", ""Helvetica Neue"", Helvetica, Arial, sans-serif","""Montserrat"", ""Helvetica Neue"", Helvetica, Arial, sans-serif",,,direct reference
+--ad-type-h1-fluid,shared / component,"clamp(2rem, 4.5vw, 3rem)","clamp(2rem, 4.5vw, 3rem)","clamp(2rem, 4.5vw, 3rem)","clamp(2rem, 4.5vw, 3rem)","clamp(2rem, 4.5vw, 3rem)","clamp(2rem, 4.5vw, 3rem)",,,direct reference
+--ad-type-h1-leading,shared / component,var(--ad-leading-heading),var(--ad-leading-heading),var(--ad-leading-heading),1.16,1.16,1.16,,,direct reference
+--ad-type-h1-size,shared / component,var(--ad-size-48),var(--ad-size-48),var(--ad-size-48),3rem,3rem,3rem,,,direct reference
+--ad-type-h1-tracking,shared / component,var(--ad-tracking-heading),var(--ad-tracking-heading),var(--ad-tracking-heading),-0.025em,-0.025em,-0.025em,,,direct reference
+--ad-type-h1-weight,shared / component,var(--ad-font-weight-bold),var(--ad-font-weight-bold),var(--ad-font-weight-bold),700,700,700,,,direct reference
+--ad-type-h2-family,shared / component,var(--ad-font-display),var(--ad-font-display),var(--ad-font-display),"""Montserrat"", ""Helvetica Neue"", Helvetica, Arial, sans-serif","""Montserrat"", ""Helvetica Neue"", Helvetica, Arial, sans-serif","""Montserrat"", ""Helvetica Neue"", Helvetica, Arial, sans-serif",,,direct reference
+--ad-type-h2-leading,shared / component,var(--ad-leading-heading),var(--ad-leading-heading),var(--ad-leading-heading),1.16,1.16,1.16,,,direct reference
+--ad-type-h2-size,shared / component,var(--ad-size-32),var(--ad-size-32),var(--ad-size-32),2rem,2rem,2rem,,,direct reference
+--ad-type-h2-tracking,shared / component,var(--ad-tracking-heading),var(--ad-tracking-heading),var(--ad-tracking-heading),-0.025em,-0.025em,-0.025em,,,direct reference
+--ad-type-h2-weight,shared / component,var(--ad-font-weight-semibold),var(--ad-font-weight-semibold),var(--ad-font-weight-semibold),600,600,600,,,direct reference
+--ad-type-h3-family,shared / component,var(--ad-font-display),var(--ad-font-display),var(--ad-font-display),"""Montserrat"", ""Helvetica Neue"", Helvetica, Arial, sans-serif","""Montserrat"", ""Helvetica Neue"", Helvetica, Arial, sans-serif","""Montserrat"", ""Helvetica Neue"", Helvetica, Arial, sans-serif",,,direct reference
+--ad-type-h3-leading,shared / component,var(--ad-leading-heading),var(--ad-leading-heading),var(--ad-leading-heading),1.16,1.16,1.16,,,direct reference
+--ad-type-h3-size,shared / component,var(--ad-size-24),var(--ad-size-24),var(--ad-size-24),1.5rem,1.5rem,1.5rem,,,direct reference
+--ad-type-h3-tracking,shared / component,var(--ad-tracking-heading),var(--ad-tracking-heading),var(--ad-tracking-heading),-0.025em,-0.025em,-0.025em,,,direct reference
+--ad-type-h3-weight,shared / component,var(--ad-font-weight-semibold),var(--ad-font-weight-semibold),var(--ad-font-weight-semibold),600,600,600,,,direct reference
+--ad-type-h4-family,shared / component,var(--ad-font-display),var(--ad-font-display),var(--ad-font-display),"""Montserrat"", ""Helvetica Neue"", Helvetica, Arial, sans-serif","""Montserrat"", ""Helvetica Neue"", Helvetica, Arial, sans-serif","""Montserrat"", ""Helvetica Neue"", Helvetica, Arial, sans-serif",,,direct reference
+--ad-type-h4-leading,shared / component,var(--ad-leading-heading),var(--ad-leading-heading),var(--ad-leading-heading),1.16,1.16,1.16,,,direct reference
+--ad-type-h4-size,shared / component,var(--ad-size-20),var(--ad-size-20),var(--ad-size-20),1.25rem,1.25rem,1.25rem,,,direct reference
+--ad-type-h4-tracking,shared / component,var(--ad-tracking-heading),var(--ad-tracking-heading),var(--ad-tracking-heading),-0.025em,-0.025em,-0.025em,,,direct reference
+--ad-type-h4-weight,shared / component,var(--ad-font-weight-semibold),var(--ad-font-weight-semibold),var(--ad-font-weight-semibold),600,600,600,,,direct reference
+--ad-type-index-family,shared / component,var(--ad-font-mono),var(--ad-font-mono),var(--ad-font-mono),"""IBM Plex Mono"", ""SFMono-Regular"", Consolas, monospace","""IBM Plex Mono"", ""SFMono-Regular"", Consolas, monospace","""IBM Plex Mono"", ""SFMono-Regular"", Consolas, monospace",,,direct reference
+--ad-type-index-leading,shared / component,var(--ad-leading-compact),var(--ad-leading-compact),var(--ad-leading-compact),1.35,1.35,1.35,,,direct reference
+--ad-type-index-size,shared / component,var(--ad-size-12),var(--ad-size-12),var(--ad-size-12),0.75rem,0.75rem,0.75rem,,,direct reference
+--ad-type-index-tracking,shared / component,var(--ad-tracking-mono),var(--ad-tracking-mono),var(--ad-tracking-mono),0em,0em,0em,,,direct reference
+--ad-type-index-weight,shared / component,var(--ad-font-weight-medium),var(--ad-font-weight-medium),var(--ad-font-weight-medium),500,500,500,,,direct reference
+--ad-type-label-family,shared / component,var(--ad-font-sans),var(--ad-font-sans),var(--ad-font-sans),"""Open Sans"", ""Helvetica Neue"", Helvetica, Arial, sans-serif","""Open Sans"", ""Helvetica Neue"", Helvetica, Arial, sans-serif","""Open Sans"", ""Helvetica Neue"", Helvetica, Arial, sans-serif",,,direct reference
+--ad-type-label-leading,shared / component,var(--ad-leading-ui),var(--ad-leading-ui),var(--ad-leading-ui),1.45,1.45,1.45,,,direct reference
+--ad-type-label-size,shared / component,var(--ad-size-14),var(--ad-size-14),var(--ad-size-14),0.875rem,0.875rem,0.875rem,var(--ad-size-14),,direct reference
+--ad-type-label-tracking,shared / component,var(--ad-tracking-normal),var(--ad-tracking-normal),var(--ad-tracking-normal),0em,0em,0em,,,direct reference
+--ad-type-label-weight,shared / component,var(--ad-font-weight-semibold),var(--ad-font-weight-semibold),var(--ad-font-weight-semibold),600,600,600,,,direct reference
+--ad-type-lead-family,shared / component,var(--ad-font-sans),var(--ad-font-sans),var(--ad-font-sans),"""Open Sans"", ""Helvetica Neue"", Helvetica, Arial, sans-serif","""Open Sans"", ""Helvetica Neue"", Helvetica, Arial, sans-serif","""Open Sans"", ""Helvetica Neue"", Helvetica, Arial, sans-serif",,,direct reference
+--ad-type-lead-leading,shared / component,var(--ad-leading-body),var(--ad-leading-body),var(--ad-leading-body),1.6,1.6,1.6,,,direct reference
+--ad-type-lead-size,shared / component,var(--ad-size-20),var(--ad-size-20),var(--ad-size-20),1.25rem,1.25rem,1.25rem,,,direct reference
+--ad-type-lead-tracking,shared / component,var(--ad-tracking-normal),var(--ad-tracking-normal),var(--ad-tracking-normal),0em,0em,0em,,,direct reference
+--ad-type-lead-weight,shared / component,var(--ad-font-weight-regular),var(--ad-font-weight-regular),var(--ad-font-weight-regular),400,400,400,,,direct reference
+--ad-type-reading-family,shared / component,var(--ad-font-serif),var(--ad-font-serif),var(--ad-font-serif),"""Source Serif 4"", Georgia, serif","""Source Serif 4"", Georgia, serif","""Source Serif 4"", Georgia, serif",,,direct reference
+--ad-type-reading-leading,shared / component,var(--ad-leading-reading),var(--ad-leading-reading),var(--ad-leading-reading),1.7,1.7,1.7,,,direct reference
+--ad-type-reading-size,shared / component,var(--ad-size-18),var(--ad-size-18),var(--ad-size-18),1.125rem,1.125rem,1.125rem,,,direct reference
+--ad-type-reading-tracking,shared / component,var(--ad-tracking-normal),var(--ad-tracking-normal),var(--ad-tracking-normal),0em,0em,0em,,,direct reference
+--ad-type-reading-weight,shared / component,var(--ad-font-weight-regular),var(--ad-font-weight-regular),var(--ad-font-weight-regular),400,400,400,,,direct reference
+--ad-z-base,primitive,0,0,0,0,0,0,,,reserved / not demonstrated
+--ad-z-dialog,primitive,50,50,50,50,50,50,,,reserved / not demonstrated
+--ad-z-dropdown,primitive,30,30,30,30,30,30,,,reserved / not demonstrated
+--ad-z-overlay,primitive,40,40,40,40,40,40,,,reserved / not demonstrated
+--ad-z-raised,primitive,10,10,10,10,10,10,,,reserved / not demonstrated
+--ad-z-sticky,primitive,20,20,20,20,20,20,,,reserved / not demonstrated
+--ad-z-toast,primitive,60,60,60,60,60,60,,,reserved / not demonstrated
+--ad-z-tooltip,primitive,70,70,70,70,70,70,,,direct reference

@@ -1,0 +1,118 @@
+{
+  "name": "Artsen Design",
+  "version": "0.5.3",
+  "status": "bounded pilot ready; actual-font proof and public rollout approval pending",
+  "philosophy": "Symbolic Industrialism",
+  "positioning": "Digital craftsmanship: make complex things understandable and useful.",
+  "process": [
+    "Order",
+    "Signal",
+    "Transformation"
+  ],
+  "palette": {
+    "primary": {
+      "name": "Signal Rose",
+      "hex": "#FF7096",
+      "token": "--ad-color-signal-400",
+      "lightForeground": "#A12E58",
+      "usage": "intentional attention, selection, and emphasized action"
+    },
+    "secondary": {
+      "name": "Ether Violet",
+      "hex": "#B895F4",
+      "token": "--ad-color-ether-400",
+      "lightForeground": "#6B479E",
+      "usage": "optional expressive artwork and labeled abstract concepts, not routine controls"
+    }
+  },
+  "themes": {
+    "dark": {
+      "name": "Carbon",
+      "canvas": "#181916",
+      "recommendedFor": "studio and expressive personal brand"
+    },
+    "slate": {
+      "name": "Slate",
+      "canvas": "#080A12",
+      "recommendedFor": "technical/research workbenches"
+    },
+    "light": {
+      "name": "Paper",
+      "canvas": "#F3F0E8",
+      "recommendedFor": "editorial, documentation and print"
+    }
+  },
+  "density": [
+    "standard",
+    "compact",
+    "expressive"
+  ],
+  "defaultReferenceTheme": "dark",
+  "cssFallbackTheme": "light",
+  "fonts": {
+    "display": "Montserrat",
+    "ui": "Open Sans",
+    "reading": "Source Serif 4",
+    "technical": "IBM Plex Mono",
+    "bundled": false,
+    "delivery": "Google Fonts opt-in; local for offline"
+  },
+  "requirements": {
+    "tokenPrefix": "--ad-",
+    "targetAccessibility": "WCAG 2.2 AA; adopting-project verification required",
+    "logo": "not in scope",
+    "symbolicMotifs": "order, orientation, transformation, potential, relationship; use intentionally",
+    "avoid": [
+      "decorative gradients",
+      "gratuitous cards",
+      "excessive roundness",
+      "fake data",
+      "inert controls",
+      "color-only meaning"
+    ]
+  },
+  "entrypoints": {
+    "agent": "AGENTS.md",
+    "skill": "SKILL.md",
+    "standards": "BRAND-STANDARDS.md",
+    "tokens": "artsen.tokens.json",
+    "stylesheet": "artsen.tokens.css",
+    "starter": "artsen.components.css",
+    "visual": "examples/",
+    "handoff": "HANDOFF-PROMPT.md",
+    "fontProofRunner": "tests/prove_fonts.py",
+    "scopedStylesheet": "artsen.tokens.scoped.css",
+    "integrationTest": "tests/test_integration.py",
+    "adoptionRoadmap": "ADOPTION-ROADMAP.md",
+    "typographyAndIcons": "TYPOGRAPHY-ICONS.md"
+  },
+  "distributionNote": "Full release includes specimen and previews. Portable edition includes studio, research, workbench and embedding examples with their stylesheet sources and integration tests. No font binaries are bundled.",
+  "fullReleaseOnly": [
+    "specimen.html",
+    "previews/",
+    "build_specimen.py",
+    "build_examples.py",
+    "build_motifs.py",
+    "test_specimen.py",
+    "tests/test_examples.py",
+    "tests/EXAMPLE-RESULTS.txt",
+    "token-reference.csv",
+    "MANIFEST.sha256",
+    "scope-preview.html",
+    "typography-google.html"
+  ],
+  "processDescription": "Brand philosophy, not a mandatory three-stage workflow.",
+  "reviewGates": {
+    "fontProof": "FONT-PROOF.md",
+    "identity": "BRAND-STANDARDS.md expressive composition gate"
+  },
+  "icons": {
+    "family": "Material Symbols Sharp",
+    "weight": 400,
+    "fill": 0,
+    "selectedFill": 1,
+    "grade": 0,
+    "opticalSize": 24,
+    "offline": "authentic upstream SVGs"
+  }
+}

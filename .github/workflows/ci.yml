@@ -1,0 +1,35 @@
+name: Validate design system
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  contract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python brand/build_tokens.py
+      - run: git diff --exit-code -- brand/artsen.tokens.css brand/artsen.tokens.scoped.css brand/artsen.tokens.json brand/artsen.colors.dtcg.json brand/contrast-report.csv brand/token-reference.csv
+      - run: python brand/tests/check_tokens.py
+      - run: python build_agent_packages.py
+      - run: python tests/check_distribution.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: agent-distributions
+          path: |
+            dist/*.zip
+            portable/*.md
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-dev.txt
+      - run: python -m playwright install --with-deps chromium
+      - run: python tools/run_browser_checks.py

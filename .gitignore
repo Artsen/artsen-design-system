@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+skills/
+dist/
+portable/
+font-proof-output/
+*.ttf
+*.otf
+*.woff
+*.woff2
+.DS_Store
