@@ -13,3 +13,5 @@ font-proof-output/
 *.woff
 *.woff2
 .DS_Store
+/site-build/
+/worker-build/
