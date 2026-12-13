@@ -96,7 +96,7 @@ def build():
     if OUT.is_symlink(): raise SystemExit('Refusing to replace a symlink')
     if OUT.exists():shutil.rmtree(OUT)
     OUT.mkdir()
-    for p in ('site.css','site.js'):shutil.copy2(SRC/p,OUT/p)
+    for p in ('site.css','site.js','_headers','_redirects'):shutil.copy2(SRC/p,OUT/p)
     for name in ('artsen.tokens.css','artsen.tokens.scoped.css','artsen.tokens.json','artsen.components.css','artsen.colors.dtcg.json','artsen.fonts.google.css','artsen.fonts.editorial.google.css','artsen.fonts.mono.google.css','artsen.icons.google.css','specimen.html','scope-preview.html','typography-google.html','contrast-report.csv','token-reference.csv'):
         dest=OUT/'brand'/name;dest.parent.mkdir(exist_ok=True);shutil.copy2(BRAND/name,dest)
     for name in ('examples','assets'):

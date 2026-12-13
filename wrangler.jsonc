@@ -1,0 +1,9 @@
+{
+  "name": "artsen-brand",
+  "compatibility_date": "2026-12-13",
+  "assets": {
+    "directory": "./site-build",
+    "html_handling": "none",
+    "not_found_handling": "404-page"
+  }
+}

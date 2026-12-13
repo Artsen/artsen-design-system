@@ -1,0 +1,2 @@
+# Keep the public HTML paths and serve the homepage at the root.
+/ /index.html 200

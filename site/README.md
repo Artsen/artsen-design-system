@@ -25,10 +25,22 @@ The test checks all ten documentation pages at five widths, with three themes an
 
 ## Cloudflare
 
-The public preview is published at [brand.artsendesign.com](https://brand.artsendesign.com/) using the `artsen-brand` Worker and a dedicated KV namespace, `artsen-brand-public-assets`, bound as `ASSETS`. The direct Static Assets upload was unavailable through the deployment connector, so this release uses versioned KV chunks. Workers and KV usage limits and charges apply. No database is required. Static Assets remains the preferred option for a future deployment pipeline.
+The public preview uses the `artsen-brand` Worker at [brand.artsendesign.com](https://brand.artsendesign.com/). The repository is connected to Workers Builds. The native Static Assets configuration is in `wrangler.jsonc`; no Worker entry point, database or KV binding is required by the new deployment.
 
-Build and validate the complete site first, then run `python site/build_worker.py`. The packer deduplicates byte-identical ZIP payloads, verifies reconstruction of every file, and creates `worker-build/worker.js`, `manifest.json`, `asset-data.bin`, and `kv-upload.json`. Upload the entries in `kv-upload.json` using the Cloudflare KV bulk write API, in small batches if necessary. Verify that all new chunk keys exist before uploading the generated Worker as an ES module with the `ASSETS` KV binding and compatibility date `2026-12-13`. The Worker uses the new content-hash prefix, so older chunks can remain available during deployment or rollback. Keep credentials outside the repository.
+| Setting | Value |
+| --- | --- |
+| Repository | `Artsen/artsen-design-system` |
+| Production branch | `main` |
+| Root directory | `/` |
+| Build command | `python -m pip install -r site/requirements.txt && python build_agent_packages.py && python tests/check_distribution.py && python site/build_site.py` |
+| Deploy command | `npx wrangler deploy` |
+| Preview deploy command | `npx wrangler preview` |
+| Asset directory | `site-build/` |
 
-The custom domain is already assigned to the Worker. Do not recreate the DNS record or replace unrelated Workers. After deployment, check HTTPS for the home page, token explorer, CSS, downloads and an unknown path. Compare downloaded bytes against the generated files. Rebuild and redeploy after source changes: a GitHub push does not automatically publish to Cloudflare. Do not commit generated output directories.
+The build copies `site/_headers` and `site/_redirects` into the output. Cloudflare serves existing `.html` paths directly, rewrites `/` to `/index.html`, and returns the custom 404 page for missing paths. Downloads are served as attachments. Do not commit generated output directories.
+
+Push changes to `main` to trigger a production build. Inspect the Workers Builds log and deployment history after each release. Check the homepage, a documentation page, CSS, token data, a download and a missing path. Compare downloadable files with the generated archives when validating a release.
+
+For rollback, use the previous deployment in Cloudflare. The original KV-backed build remains available in repository history and its namespace must be retained until the new deployment is verified and rollback is no longer needed. Do not upload KV chunks during normal development. Keep credentials outside the repository and preserve the existing custom domain.
 
 The public site is a bounded preview, not a production accessibility or font approval.
