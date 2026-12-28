@@ -41,6 +41,8 @@ The public preview uses the `artsen-brand` Worker at [brand.artsendesign.com](ht
 | Preview deploy command | `npx wrangler preview` |
 | Asset directory | `site-build/` |
 
+Keep the empty `previews` block in `wrangler.jsonc` so the branch preview command can use the same static assets.
+
 The build copies `site/_headers` and `site/_redirects` into the output. Cloudflare serves existing `.html` paths directly, rewrites `/` to `/index.html`, and returns the custom 404 page for missing paths. Downloads are served as attachments. Do not commit generated output directories.
 
 Push changes to `main` to trigger a production build. Inspect the Workers Builds log and deployment history after each release. Check the homepage, a documentation page, CSS, token data, a download and a missing path. Compare downloadable files with the generated archives when validating a release.
