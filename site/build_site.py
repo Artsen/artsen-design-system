@@ -18,7 +18,7 @@ VERSION = '0.5.5'
 E = html.escape
 
 NAV = [('Start', [('index.html','Overview'),('start.html','Quick start')]),
-       ('Design', [('foundations.html','Foundations'),('components.html','Components'),('tokens.html','Token explorer'),('patterns.html','Page patterns'),('standards.html','Brand standards')]),
+       ('Design', [('foundations.html','Foundations'),('components.html','Components'),('tokens.html','Token explorer'),('patterns.html','Page patterns'),('john-crafts.html','John Crafts'),('standards.html','Brand standards')]),
        ('Build and review', [('agents.html','Agent skills'),('validation.html','Validation'),('releases.html','Releases')])]
 
 def icon(name):
@@ -68,7 +68,46 @@ def example(id,title,description,demo,source=None,note=''):
     return f'<section id="{id}" class="ad-stack"><h2>{E(title)}</h2><p>{E(description)}</p><div class="specimen"><div class="specimen-live">{demo}</div><details><summary>HTML source</summary>{code_block(id+"-code",source)}</details></div>'+(f'<p class="ad-caption">{E(note)}</p>' if note else '')+'</section>'
 
 
-def markdown_doc(file, title,desc):
+def john_crafts_comparison():
+    """Compare the site's two themes independently of the documentation theme."""
+    modes = [('light', 'Paper'), ('dark', 'Carbon')]
+    controls = ''.join(
+        f'<label><input type="radio" name="jc-theme" value="{mode}"'
+        f'{" checked" if mode == "light" else ""}> {name}</label>' for mode, name in modes
+    )
+    layouts = [
+        ('desktop', 1440, 1425, 698, 'The JC mark and stacked name sit above a greeting beside a monochrome portrait.'),
+        ('mobile', 390, 375, 860, 'Contact stays visible beside the menu. The portrait sits below the introduction.'),
+    ]
+    views = []
+    for mode, name in modes:
+        figures = []
+        for device, viewport, width, height, alt in layouts:
+            image = f'john-crafts-{mode}-{device}.jpg'
+            shutil.copy2(SRC/'previews'/image, OUT/'brand/previews'/image)
+            figures.append(f'''<figure class="jc-{device}">
+              <a href="/brand/previews/{image}" aria-label="Open full-size {name} {device} screenshot">
+                <img src="/brand/previews/{image}" width="{width}" height="{height}" alt="{alt}">
+              </a>
+              <figcaption class="ad-caption">{device.title()} · {viewport}px</figcaption>
+            </figure>''')
+        views.append(f'''<div class="jc-view" data-ad-scope data-theme="{mode}" data-density="standard">
+          <div class="jc-shots">{''.join(figures)}</div>
+          <div class="jc-links">
+            <a class="jc-action" href="https://johncrafts.com/" aria-label="Visit site at JohnCrafts.com">Visit site</a>
+            <a href="https://johncrafts.com/projects/">Projects</a>
+            <a href="https://johncrafts.com/writing/">Writing</a>
+          </div>
+        </div>''')
+    return f'''<fieldset class="jc-compare">
+      <legend>Homepage theme</legend>
+      <div class="jc-controls">{controls}</div>
+      {''.join(views)}
+    </fieldset>
+    <p class="ad-caption">Open either screenshot at full size. These previews use the JohnCrafts.com homepage with reduced motion. The mark and portrait are specific to John Crafts.</p>'''
+
+
+def markdown_doc(file, title,desc, preview=""):
     md = MarkdownIt('commonmark',{'html':False}).enable('table')
     # Preserve source links relative to their original public repository path.
     source = file.read_text(encoding='utf-8')
@@ -77,11 +116,13 @@ def markdown_doc(file, title,desc):
     base=REPO+'/blob/main/'+file.relative_to(ROOT).as_posix()
     def href(m):
         target=html.unescape(m.group(1))
+        if target == 'JOHN-CRAFTS.md': return 'href="/john-crafts.html"'
+        if target == 'BRAND-STANDARDS.md': return 'href="/standards.html"'
         if target.startswith(('#','http://','https://','mailto:')): return m.group(0)
         return 'href="'+E(urljoin(base,target),quote=True)+'"'
     rendered=re.sub(r'href="([^"]+)"',href,rendered)
     rendered=rendered.replace('<table>','<div class="ad-table-scroll" role="region" aria-label="Reference table" tabindex="0"><table class="ad-table">').replace('</table>','</table></div>')
-    return intro(title,desc)+'<article class="doc-prose">'+rendered+'</article>'
+    return intro(title,desc)+preview+'<article class="doc-prose">'+rendered+'</article>'
 
 
 def palette():
@@ -103,7 +144,7 @@ def build():
         shutil.copytree(BRAND/name, OUT/'brand'/name)
     for name in ('studio-desktop.png','research-desktop.png','workbench-desktop.png','embedded-desktop.png'):
         dest=OUT/'brand/previews'/name;dest.parent.mkdir(exist_ok=True);shutil.copy2(BRAND/'previews'/name,dest)
-    for name in ('BRAND-STANDARDS.md','IMPLEMENTATION.md','TYPOGRAPHY-ICONS.md','VALIDATION.txt','FONT-PROOF.md','REVIEW-TEMPLATE.md','TOKEN-LIFECYCLE.md','ADOPTION-ROADMAP.md'):
+    for name in ('BRAND-STANDARDS.md','JOHN-CRAFTS.md','IMPLEMENTATION.md','TYPOGRAPHY-ICONS.md','VALIDATION.txt','FONT-PROOF.md','REVIEW-TEMPLATE.md','TOKEN-LIFECYCLE.md','ADOPTION-ROADMAP.md'):
         shutil.copy2(BRAND/name,OUT/'brand'/name)
     for name in ('LICENSE','NOTICE.md','DISTRIBUTION.md','CHANGELOG.md'):
         shutil.copy2(ROOT/name,OUT/name)
@@ -114,7 +155,7 @@ def build():
     write('favicon.svg','<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><rect width="48" height="48" fill="#181916"/><path d="M12 35L24 10l12 25M17 25h14" stroke="#F3F0E8" stroke-width="3" fill="none"/><circle cx="24" cy="10" r="3" fill="#FF7096"/></svg>')
     # A functional diagram of the actual architecture, rather than a decorative plate.
     diagram='''<figure class="home-diagram"><svg viewBox="0 0 380 270" role="img" aria-labelledby="system-graph-title"><title id="system-graph-title">The token manifest defines themes and shared styles. Those styles are used by examples and agent skills.</title><g fill="none" stroke="var(--ad-role-line-strong)" stroke-width="1.3"><path d="M190 57V93L90 135M190 93L290 135M90 175V204H190M290 175V204H190V222"/><path d="M158 13H222L254 68H126Z" stroke="var(--ad-role-accent-boundary)"/></g><g fill="var(--ad-role-surface)" stroke="var(--ad-role-line-strong)"><rect x="19" y="132" width="142" height="45"/><rect x="219" y="132" width="142" height="45"/><rect x="104" y="222" width="172" height="36"/></g><g font-family="var(--ad-font-sans)" font-size="14" fill="var(--ad-role-ink)" text-anchor="middle"><text x="190" y="39" font-weight="600">Tokens</text><text x="190" y="55" font-size="11">Source manifest</text><text x="90" y="158">Themes &amp; density</text><text x="290" y="158">Starter CSS</text><text x="190" y="244">Examples &amp; skills</text></g><circle cx="190" cy="93" r="4" fill="var(--ad-role-accent-boundary)"/></svg><figcaption class="ad-caption">The same values feed the CSS, reference pages and agent packages.</figcaption></figure>'''
-    home=f'''<header class="home-hero"><div class="ad-stack"><h1 class="ad-display">A design system for digital craftsmanship.</h1><p class="ad-lead">Use a shared visual language for websites, research tools and publications. Build with the same tokens, typography and component rules, regardless of framework.</p><div class="ad-row"><a class="ad-button" href="/start.html">Get started</a></div></div>{diagram}</header><section class="ad-stack"><h2>Explore the system</h2><div class="home-index">'''+''.join(f'<article><a href="/{p}">{t}</a><p class="ad-muted">{d}</p></article>' for p,t,d in [('foundations.html','Foundations','Color, typography, spacing, geometry and iconography.'),('components.html','Components','Live native controls, variants and copyable HTML.'),('tokens.html','Token explorer','Search the exact canonical CSS variables and see their resolved values.'),('patterns.html','Page patterns','Open the studio, publication and research workbench examples.'),('agents.html','Agent skills','Download implementation and read-only review skills for Claude and OpenAI.'),('validation.html','Validation','Inspect the recorded checks and outstanding release gates.')])+f'''</div></section><section class="ad-stack"><h2>Color and material</h2>{palette()}<p>Signal Rose identifies an intentional action or selection. Ether Violet is a secondary expressive color. The foundation remains neutral.</p><a href="/foundations.html">Read the foundations</a></section><section class="ad-stack"><h2>Current scope</h2><p>The source is available for controlled pilots. The starter CSS and reference behaviors are implemented; framework adapters and a larger accessible component library remain planned. The full real-font proof is open.</p><a href="/releases.html">Release history and roadmap</a></section>'''
+    home=f'''<header class="home-hero"><div class="ad-stack"><h1 class="ad-display">A design system for digital craftsmanship.</h1><p class="ad-lead">Use a shared visual language for websites, research tools and publications. Build with the same tokens, typography and component rules, regardless of framework.</p><div class="ad-row"><a class="ad-button" href="/start.html">Get started</a></div></div>{diagram}</header><section class="ad-stack"><h2>Explore the system</h2><div class="home-index">'''+''.join(f'<article><a href="/{p}">{t}</a><p class="ad-muted">{d}</p></article>' for p,t,d in [('foundations.html','Foundations','Color, typography, spacing, geometry and iconography.'),('components.html','Components','Live native controls, variants and copyable HTML.'),('tokens.html','Token explorer','Search the exact canonical CSS variables and see their resolved values.'),('patterns.html','Page patterns','Compare the John Crafts portfolio, studio, publication and research workbench.'),('agents.html','Agent skills','Download implementation and read-only review skills for Claude and OpenAI.'),('validation.html','Validation','Inspect the recorded checks and outstanding release gates.')])+f'''</div></section><section class="ad-stack"><h2>Color and material</h2>{palette()}<p>Signal Rose identifies an intentional action or selection. Ether Violet is a secondary expressive color. The foundation remains neutral.</p><a href="/foundations.html">Read the foundations</a></section><section class="ad-stack"><h2>Current scope</h2><p>The source is available for controlled pilots. The starter CSS and reference behaviors are implemented; framework adapters and a larger accessible component library remain planned. The full real-font proof is open.</p><a href="/releases.html">Release history and roadmap</a></section>'''
     page('index.html','Overview','Artsen design standards, components, tokens and agent skills.',home)
     setup='''<!doctype html>
 <html lang="en" data-theme="dark" data-density="standard">
@@ -171,7 +212,19 @@ def build():
     tokens=intro('Token explorer','Inspect the exact CSS variables and their computed values in the current theme and density.')+'''<section class="ad-stack"><div class="ad-row"><a class="ad-button ad-button--secondary" href="/brand/artsen.tokens.css" download>CSS</a><a class="ad-button ad-button--secondary" href="/brand/artsen.tokens.json" download>JSON</a><a class="ad-button ad-button--secondary" href="/brand/token-reference.csv" download>CSV</a></div><p>Values come from the loaded stylesheet. The smaller line shows the default Paper/standard declaration where it differs. Reserved roles are contracts without demonstrated usage in the original reference scan.</p><div class="token-controls"><div class="ad-field"><label for="token-query">Search tokens</label><input class="ad-input" id="token-query" type="search" placeholder="Name, value or role" disabled></div><div class="ad-field"><label for="token-group">Category</label><select id="token-group" class="ad-input" disabled><option value="all">All categories</option></select></div></div><div class="ad-row ad-between"><p id="token-count" role="status">Loading token data…</p><button id="token-clear" class="ad-button ad-button--secondary" type="button">Clear filters</button></div><div class="token-scroll ad-table-scroll" role="region" aria-label="Token values" tabindex="0"><table class="ad-table token-table"><thead><tr><th scope="col">Token</th><th scope="col">Current value / default declaration</th><th scope="col" class="token-copy-cell">Copy</th></tr></thead><tbody id="token-rows"></tbody></table></div><p id="token-empty" hidden>No matching tokens. Clear filters to see the inventory.</p><noscript><p>JavaScript is required for the explorer. Download the CSS or JSON above for the complete reference.</p></noscript></section>'''
     page('tokens.html','Token explorer','Search and inspect the current values of the Artsen CSS tokens.',tokens,True)
     patterns=intro('Page patterns','Different compositions from the same visual foundations.')+''.join(f'<section class="pattern-row"><div class="ad-stack"><h2>{t}</h2><p class="ad-muted">{mode}</p><p>{d}</p><div class="ad-row"><a class="ad-button" href="{link}">Open example</a></div></div><figure><img src="/brand/previews/{image}" alt="{alt}" loading="lazy"><figcaption class="ad-caption">Captured reference using available fonts; not an actual-font proof.</figcaption></figure></section>' for t,mode,d,link,image,alt in [('Studio','Carbon / expressive','A public project index and a diagram about Site Ledger’s evidence relationships.','/brand/examples/studio.html','studio-desktop.png','Studio reference with public project list'),('Publication','Paper / standard','Editorial reading measure, source attribution, document metadata and uncertainty.','/brand/examples/research.html','research-desktop.png','Publication reference with readable prose and diagrams'),('Research workbench','Slate / compact','A collapsible navigation rail, search, review statuses and an inspector.','/brand/examples/workbench.html','workbench-desktop.png','Research workbench with selected record'),('Embedded interface','Independent scopes','A Paper pane inside a Slate workspace with separate mode controls.','/brand/scope-preview.html','embedded-desktop.png','Nested light and dark theme reference')])
-    page('patterns.html','Page patterns','Reference applications for studio, editorial and research workflows.',patterns)
+    patterns += '''<section class="pattern-row"><div class="ad-stack">
+      <h2>John Crafts</h2><p class="ad-muted">Paper and Carbon / standard</p>
+      <p>See how the dot in the JC mark carries through to the greeting, navigation and project links.</p>
+      <div><a class="ad-button" href="/john-crafts.html">Compare layouts</a></div>
+    </div><figure>
+      <img src="/brand/previews/john-crafts-light-desktop.jpg" alt="John Crafts homepage in Paper with a rose period and monochrome portrait" width="1425" height="698" loading="lazy">
+      <figcaption class="ad-caption">JohnCrafts.com in Paper</figcaption>
+    </figure></section>'''
+    page('patterns.html','Page patterns','Reference applications for portfolio, studio, editorial and research workflows.',patterns)
+    profile = PROFILE['applications']['johncrafts.com']
+    description = 'Compare the personal site on desktop and mobile. Switch between Paper and Carbon without changing the documentation theme.'
+    page('john-crafts.html', 'John Crafts', description,
+         markdown_doc(BRAND/profile['profile'], 'John Crafts', description, john_crafts_comparison()))
     downloads=[('Implementation skill',f'artsen-design-implement-v{VERSION}.zip','Build or migrate an authorized interface.'),('Review skill',f'artsen-design-review-v{VERSION}.zip','Audit an implementation without editing it.'),('OpenAI plugin bundle',f'artsen-design-system-openai-v{VERSION}.zip','Both skills in the OpenAI package format.'),('Claude plugin bundle',f'artsen-design-system-claude-v{VERSION}.zip','Both skills in the Claude package format.'),('Universal Markdown reference',f'Artsen-Design-System-v{VERSION}-Agent-Reference.md','Complete portable source for chat or project knowledge; no ZIP extraction.')]
     agent_intro=intro('Agent skills','Use the same pinned design contract with Claude, OpenAI and other coding agents.')+'''<section class="ad-stack"><h2>Downloads</h2><p>Each skill contains its own source references. Choose Implement for an authorized build, and Review for a read-only assessment. Installation and automatic activation have not been independently verified on every provider.</p>'''
     for name,file,desc in downloads:

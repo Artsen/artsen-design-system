@@ -7,6 +7,7 @@ Start with `brand/BRAND-STANDARDS.md`, `brand/TYPOGRAPHY-ICONS.md`, `brand/AGENT
 | Need | Reference relative to this directory |
 |---|---|
 | Exact values and theme/density mappings | `brand/artsen.tokens.json`, `brand/artsen.tokens.css`, `brand/artsen.tokens.scoped.css`, `brand/token-reference.csv` |
+| JohnCrafts.com identity, page layouts, activity and interaction | `brand/JOHN-CRAFTS.md` |
 | Starter components | `brand/artsen.components.css` |
 | Font and icon delivery | `brand/TYPOGRAPHY-ICONS.md`, `brand/artsen.fonts*.google.css`, `brand/artsen.icons.google.css`, `brand/assets/icons/` |
 | Symbolic geometry | `brand/assets/motifs/` and its README |

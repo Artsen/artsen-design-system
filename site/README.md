@@ -21,7 +21,11 @@ python -m playwright install chromium
 python site/test_site.py
 ```
 
-The test checks all ten documentation pages at five widths, with three themes and three density modes; it also checks token filtering and native demonstration interactions. In an environment that blocks browser navigation, set `ARTSEN_INLINE_TEST=1` to use exact local CSS and JavaScript embedded in the browser page and substitute the local token data for its fetch. This fallback does not verify HTTP serving or remote font loading. Set `ARTSEN_SCREENSHOTS` to an existing output directory to capture selected pages.
+The test checks all eleven documentation pages at five widths, with three themes and three density modes; it also checks token filtering, native demonstrations and the independent John Crafts preview at enlarged text sizes. In an environment that blocks browser navigation, set `ARTSEN_INLINE_TEST=1` to use exact local CSS and JavaScript embedded in the browser page and substitute the local token data for its fetch. This fallback does not verify HTTP serving or remote font loading. Set `ARTSEN_SCREENSHOTS` to an existing output directory to capture selected pages.
+
+## John Crafts preview
+
+The guide uses `brand/JOHN-CRAFTS.md` and the application entry in `brand/brand-profile.json`. The four images under `site/previews/` show the published homepage masthead and introduction in Chromium at 1440px and 390px, with reduced motion. The captured area excludes the scrollbar gutter. Open the full-size images to review the mark and portrait. Keep the source artwork and font binaries out of the distribution.
 
 ## Cloudflare
 

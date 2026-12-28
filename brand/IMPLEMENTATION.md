@@ -50,6 +50,7 @@ Connect a real action before shipping. Keep forms/links accessible and native. U
 | PDF / print / decks | Map visual roles into page styles, print size, page grid, folios, source captions. Use black/white-safe semantics and verify reading order, printer profile and contrast separately. |
 
 ## Theme / density decisions
+- [John Crafts](JOHN-CRAFTS.md) uses Paper or Carbon at standard density. Give the dark work sections and footer their own `data-ad-scope`, `data-theme="dark"` and `data-density="standard"`. Keep the custom display tracking, pill action and dot behavior local.
 - Studio: Carbon + expressive, real project identification and work index first; a purposeful artifact or diagram; neutral primary action only if justified.
 - Workbench: Slate + compact or standard, rail, flat lists and inspector; collapse on small screens; minimum touch hit area 44px on coarse pointer.
 - Publication/docs: Paper + standard, Source Serif 4 for sustained reading, limited line length, evidence/source metadata and progressive disclosure. Do not force reading text into cards.
