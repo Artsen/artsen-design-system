@@ -4,7 +4,7 @@ from playwright.sync_api import sync_playwright
 from urllib.parse import urlsplit, unquote
 import mimetypes, os, shutil, json, hashlib, re, base64
 BASE = Path(__file__).resolve().parents[1] / 'site-build'
-PAGES = ['index','start','foundations','components','tokens','patterns','standards','agents','validation','releases']
+PAGES = ['index','start','foundations','components','tokens','patterns','john-crafts','standards','agents','validation','releases']
 with sync_playwright() as w:
     browser = w.chromium.launch(executable_path=os.environ.get('ARTSEN_CHROMIUM') or shutil.which('chromium') or w.chromium.executable_path, headless=True, args=['--no-sandbox'])
     page = browser.new_page(viewport={'width':1440,'height':900})
@@ -56,6 +56,43 @@ with sync_playwright() as w:
         if os.getenv('ARTSEN_SCREENSHOTS') and filename in ['index','tokens','components','foundations']:
             page.screenshot(path=str(Path(os.environ['ARTSEN_SCREENSHOTS'])/f'artsen-docs-{filename}.png'))
         print('PASS',filename,flush=True)
+    # The personal site supports only Paper and Carbon, independent of the host.
+    load('patterns')
+    assert page.locator('main a[href="/john-crafts.html"]').count()==1
+    load('standards')
+    assert page.locator('main a[href="/john-crafts.html"]').count()>=1
+    load('john-crafts')
+    page.locator('#site-theme').select_option('slate')
+    page.locator('#site-density').select_option('compact')
+    paper = page.locator('.jc-controls input[value=light]')
+    paper.focus()
+    for theme, canvas, ink in [('light','rgb(243, 240, 232)','rgb(161, 46, 88)'),
+                               ('dark','rgb(24, 25, 22)','rgb(255, 112, 150)')]:
+        if theme=='dark': page.keyboard.press('ArrowRight')
+        view=page.locator('.jc-view:visible')
+        assert view.count()==1 and view.get_attribute('data-theme')==theme
+        assert view.get_attribute('data-density')=='standard'
+        assert page.locator('html').get_attribute('data-theme')=='slate'
+        assert page.locator('html').get_attribute('data-density')=='compact'
+        assert view.evaluate('e=>getComputedStyle(e).backgroundColor')==canvas
+        assert view.locator('.jc-links a').nth(1).evaluate('e=>getComputedStyle(e).color')==ink
+        assert view.locator('img').count()==2
+        for shot in view.locator('img').all():
+            assert shot.evaluate('async e=>{await e.decode();return e.naturalWidth===Number(e.getAttribute("width"))}')
+            assert theme in shot.locator('..').get_attribute('href')
+        page.keyboard.press('Tab')
+        assert view.locator('a').first.evaluate('e=>e===document.activeElement && getComputedStyle(e).outlineStyle==="solid"')
+        page.keyboard.press('Shift+Tab')
+    page.evaluate('document.documentElement.style.fontSize="200%"')
+    page.add_style_tag(content='*{letter-spacing:.12em!important;word-spacing:.16em!important;line-height:1.5!important}p{margin-bottom:2em!important}')
+    for width in (320,390):
+        page.set_viewport_size({'width':width,'height':844})
+        assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'), width
+    page.evaluate('document.documentElement.style.removeProperty("font-size")')
+    page.locator('#site-theme').select_option('dark')
+    page.locator('#site-density').select_option('standard')
+    page.set_viewport_size({'width':1440,'height':900})
+    print('PASS John Crafts previews, independent roles, keyboard and enlarged text.',flush=True)
     load('tokens');page.wait_for_function("document.querySelector('#token-count').textContent==='495 of 495 tokens'")
     page.locator('#token-query').fill('role-canvas');assert page.locator('#token-rows tr').filter(has=page.locator('td:first-child code:text-is("--ad-role-canvas")')).count()==1
     assert '#181916' in page.locator('#token-rows').text_content()

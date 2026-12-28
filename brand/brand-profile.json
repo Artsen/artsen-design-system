@@ -42,6 +42,14 @@
       "recommendedFor": "editorial, documentation and print"
     }
   },
+  "applications": {
+    "johncrafts.com": {
+      "profile": "JOHN-CRAFTS.md",
+      "themes": ["light", "dark"],
+      "fallbackTheme": "light",
+      "density": "standard"
+    }
+  },
   "density": [
     "standard",
     "compact",

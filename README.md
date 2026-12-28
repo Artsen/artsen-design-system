@@ -118,6 +118,7 @@ For Codex, copy the generated skill folders to the appropriate `.agents/skills/`
 
 | Example | What to inspect |
 | --- | --- |
+| [John Crafts](brand/JOHN-CRAFTS.md) | Personal portfolio in Paper and Carbon. Compare the [desktop](site/previews/john-crafts-light-desktop.jpg) and [mobile](site/previews/john-crafts-dark-mobile.jpg) layouts. |
 | [Studio](brand/examples/studio.html) | Public project content and an evidence diagram; Carbon, expressive density. |
 | [Publication](brand/examples/research.html) | Reading measure, metadata, source references and relationship notation; Paper. |
 | [Workbench](brand/examples/workbench.html) | Search, navigation rail, record inspector and status; Slate, compact density. |

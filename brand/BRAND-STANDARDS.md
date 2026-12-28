@@ -12,7 +12,7 @@ Version 0.5.3 · December 2026 · Color direction approved; corrective working r
 
 | Expression | Default direction | Symbolic intensity |
 |---|---|---|
-| JohnCrafts.com | Paper-first editorial; neutral typography, restrained Signal | Quiet: one meaningful motif, optional numbered notes |
+| [JohnCrafts.com](JOHN-CRAFTS.md) | Personal portfolio in Paper or Carbon, standard density, Montserrat and Open Sans | The JC dot connects the mark, greeting and navigation. A monochrome portrait sits over rose and teal. |
 | ArtsenDesign | Paper or Carbon; vivid Signal, strong asymmetry, confident craft | Deliberate: construction studies and selected expressive compositions |
 | h3x.xyz | Slate/Carbon; controlled distortion, procedural geometry and experiments | Experimental: recursive/animated motifs, opt-in effects and reduced motion |
 | Research tools | Slate or Paper; compact or standard; task-first | Functional: selection, evidence relationships, provenance and transformation diagrams |
@@ -181,6 +181,8 @@ Use Material Symbols Sharp as the single functional icon family; do not mix Shar
 Signature motif (optional): real index numbers, register marks and short Signal rules. Use it in one intentional location per composition, not behind every heading. Real photography: controlled light, deliberate cropping, documentary intent, subtle desaturation if useful. Editorial illustration should arise from a concept; do not default to a random abstract AI-generated image. Avoid meaningless wireframes, fake code, generic glowing orbs, pseudo-scientific graphics and repeating grain that reduces contrast.
 
 ## 08 / Application-specific composition
+
+**John Crafts.** Pair the stacked name and JC mark with a first-person introduction. Keep the greeting’s period Signal Rose in both themes. Use underlined link text in the theme’s link color and a neutral, fully rounded primary action. Alternate the page canvas with dark work sections, show projects through illustrations and use ruled rows for writing. The [John Crafts profile](JOHN-CRAFTS.md) covers responsive type, the portrait, focus, motion and the activity calendar. These choices apply only to the personal site.
 
 **Studio/marketing:** lead with identification and real work, not a generic benefit promise. Use a primary action only when a user has an obvious next task. A project index, real artifact or genuine diagram may lead; contact and proof follow the actual information architecture. Vary section heights and proportions with content. Avoid cookie-cutter hero → three cards → logos → testimonials → CTA when it is not the right narrative.
 
