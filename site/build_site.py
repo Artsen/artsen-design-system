@@ -76,8 +76,8 @@ def john_crafts_comparison():
         f'{" checked" if mode == "light" else ""}> {name}</label>' for mode, name in modes
     )
     layouts = [
-        ('desktop', 1440, 1425, 698, 'The JC mark and stacked name sit above a greeting beside a monochrome portrait.'),
-        ('mobile', 390, 375, 860, 'Contact stays visible beside the menu. The portrait sits below the introduction.'),
+        ('desktop', 1440, 1425, 750, 'John’s portrait starts level with the greeting beside the introduction and AI Work Autopsy announcement.'),
+        ('mobile', 390, 375, 957, 'Contact stays beside the menu. The AI Work Autopsy announcement sits between the introduction and portrait.'),
     ]
     views = []
     for mode, name in modes:
@@ -217,7 +217,7 @@ def build():
       <p>See how the dot in the JC mark carries through to the greeting, navigation and project links.</p>
       <div><a class="ad-button" href="/john-crafts.html">Compare layouts</a></div>
     </div><figure>
-      <img src="/brand/previews/john-crafts-light-desktop.jpg" alt="John Crafts homepage in Paper with a rose period and monochrome portrait" width="1425" height="698" loading="lazy">
+      <img src="/brand/previews/john-crafts-light-desktop.jpg" alt="John Crafts homepage in Paper with a rose period and monochrome portrait" width="1425" height="750" loading="lazy">
       <figcaption class="ad-caption">JohnCrafts.com in Paper</figcaption>
     </figure></section>'''
     page('patterns.html','Page patterns','Reference applications for portfolio, studio, editorial and research workflows.',patterns)
