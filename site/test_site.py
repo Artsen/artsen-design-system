@@ -57,8 +57,14 @@ with sync_playwright() as w:
             page.screenshot(path=str(Path(os.environ['ARTSEN_SCREENSHOTS'])/f'artsen-docs-{filename}.png'))
         print('PASS',filename,flush=True)
     # The personal site supports only Paper and Carbon, independent of the host.
+    def check_screenshot(image):
+        actual = image.evaluate('async e=>{await e.decode();return [e.naturalWidth,e.naturalHeight]}')
+        expected = [int(image.get_attribute(key)) for key in ('width','height')]
+        assert actual == expected, (image.get_attribute('alt'),actual,expected)
+
     load('patterns')
     assert page.locator('main a[href="/john-crafts.html"]').count()==1
+    check_screenshot(page.locator('main .pattern-row:has(a[href="/john-crafts.html"]) img'))
     load('standards')
     assert page.locator('main a[href="/john-crafts.html"]').count()>=1
     load('john-crafts')
@@ -78,7 +84,7 @@ with sync_playwright() as w:
         assert view.locator('.jc-links a').nth(1).evaluate('e=>getComputedStyle(e).color')==ink
         assert view.locator('img').count()==2
         for shot in view.locator('img').all():
-            assert shot.evaluate('async e=>{await e.decode();return e.naturalWidth===Number(e.getAttribute("width"))}')
+            check_screenshot(shot)
             assert theme in shot.locator('..').get_attribute('href')
         page.keyboard.press('Tab')
         assert view.locator('a').first.evaluate('e=>e===document.activeElement && getComputedStyle(e).outlineStyle==="solid"')

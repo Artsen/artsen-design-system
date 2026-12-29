@@ -125,7 +125,7 @@ body { min-height:100vh; }
 .jc-controls input { margin:0; inline-size:var(--ad-size-20); block-size:var(--ad-size-20); accent-color:var(--ad-role-accent-boundary); }
 .jc-compare:has([value=light]:checked) .jc-view[data-theme=dark],
 .jc-compare:has([value=dark]:checked) .jc-view[data-theme=light] { display:none; }
-.jc-shots { display:grid; grid-template-columns:minmax(0,4.68fr) minmax(0,1fr); gap:var(--ad-space-16); }
+.jc-shots { display:grid; grid-template-columns:minmax(0,4.8fr) minmax(0,1fr); gap:var(--ad-space-16); }
 .jc-shots a,.jc-shots img { display:block; width:100%; }
 .jc-shots img { border:var(--ad-stroke-hairline) solid var(--ad-role-line-strong); }
 .jc-shots figcaption { margin-top:var(--ad-space-8); }
